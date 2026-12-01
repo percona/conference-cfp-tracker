@@ -12,11 +12,12 @@ Same pipeline as this repo's Notion sync, with Jira as the destination:
 - Start date, Finish Date, and Due date are refreshed when the event is
   rescheduled, unless the Jira history already has an edit from a manager.
 - When a synced CFP drops out of the open feed, set CFP Status to Closed.
-  The Jira status is moved to Closed only after the event has passed, and only
-  if nobody has triaged the card (workflow still Open, CFP Status not triaged,
-  no assignee).
-  If the event is still ahead and open talks are linked (not Closed or
-  Rejected), move Open, Closed,
+  The Jira status stays until 14 days after the event ends (finish, else due,
+  else start). Then imported cards (label ``developers-events`` or
+  ``cfp-sync``) in Open, In Progress, Pending, or Speakers Recruitment are
+  moved to Closed, including ones a manager marked Slacked or Manual.
+  Cards with a linked talk that is not Closed or Rejected are left alone.
+  If the event is still ahead and open talks are linked, move Open, Closed,
   or In Progress (not shown on the conference board) to Speakers Recruitment
   and clear Resolution. Any other status a manager already set is left as-is.
 
@@ -34,7 +35,7 @@ import argparse
 import os
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from typing import Any
 
 import requests
@@ -68,6 +69,10 @@ CFP_SOURCE = "customfield_13508"
 CFP_STATUS = "customfield_13509"
 ACTIVE_STATUS = "Speakers Recruitment"
 CLOSED_TALK_STATUSES = ("Closed", "Rejected")
+# Close the workflow this many days after the event ends, not on the start date.
+EVENT_CLOSE_GRACE_DAYS = 14
+# Statuses the import may still be sitting in after the event is over.
+OVERDUE_CLOSE_STATUSES = frozenset({"Open", "In Progress", "Pending", "Speakers Recruitment"})
 
 _http = requests.Session()
 _http.trust_env = False
@@ -236,7 +241,7 @@ def update_fields(
     return fields
 
 
-def load_conferences() -> tuple[dict[str, dict[str, Any]], dict[tuple[str, str], str]]:
+def load_conferences() -> tuple[dict[str, dict[str, Any]], dict[tuple[str, str], str], list[dict[str, Any]]]:
     issues = jira_search(
         f'project = {PROJECT_KEY} AND issuetype = "{ISSUE_TYPE}" ORDER BY key ASC',
         [
@@ -258,6 +263,7 @@ def load_conferences() -> tuple[dict[str, dict[str, Any]], dict[tuple[str, str],
     )
     by_url: dict[str, dict[str, Any]] = {}
     by_name_start: dict[tuple[str, str], str] = {}
+    records: list[dict[str, Any]] = []
     for issue in issues:
         fields = issue.get("fields") or {}
         url_key = normalize_url(fields.get(CONF_URL))
@@ -284,7 +290,8 @@ def load_conferences() -> tuple[dict[str, dict[str, Any]], dict[tuple[str, str],
         start = fields.get(START_DATE) or ""
         if name and start:
             by_name_start.setdefault((name, start), issue["key"])
-    return by_url, by_name_start
+        records.append(record)
+    return by_url, by_name_start, records
 
 
 _sync_account_id: str | None = None
@@ -389,20 +396,6 @@ def owned(record: dict[str, Any]) -> bool:
     return OWNED_LABEL in (record.get("labels") or [])
 
 
-# Manager already touched the card. Leave the Jira workflow status alone.
-TRIAGED_CFP_STATUSES = frozenset({"Slacked", "Manual", "Not Applicable"})
-
-
-def untouched(record: dict[str, Any]) -> bool:
-    """True when managers have not moved, triaged, or assigned the conference."""
-    if (record.get("status") or "") != "Open":
-        return False
-    if record.get("assignee"):
-        return False
-    cfp_status = record.get("cfp_status") or "Open"
-    return cfp_status not in TRIAGED_CFP_STATUSES
-
-
 def talk_link_count(fields: dict[str, Any]) -> int:
     count = 0
     for link in fields.get("issuelinks") or []:
@@ -425,6 +418,45 @@ def event_still_ahead(record: dict[str, Any]) -> bool:
         return False
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     return start >= today
+
+
+def event_end_date(record: dict[str, Any]):
+    """Finish date, else the calendar due date, else the start date."""
+    for key in ("finish", "due", "start"):
+        raw = str(record.get(key) or "")[:10]
+        if len(raw) < 10:
+            continue
+        try:
+            return datetime.strptime(raw, "%Y-%m-%d").date()
+        except ValueError:
+            continue
+    return None
+
+
+def event_overdue(record: dict[str, Any], *, days: int = EVENT_CLOSE_GRACE_DAYS) -> bool:
+    """True once `days` have passed after the event ended."""
+    end = event_end_date(record)
+    if end is None:
+        return False
+    today = datetime.now(timezone.utc).date()
+    return today >= end + timedelta(days=days)
+
+
+def imported(record: dict[str, Any]) -> bool:
+    """Card came from the developers.events import, including older runs."""
+    labels = record.get("labels") or []
+    return SOURCE_LABEL in labels or OWNED_LABEL in labels
+
+
+def close_after_event(record: dict[str, Any]) -> bool:
+    """Imported card, event ended two weeks ago, and no live talk is linked."""
+    if not imported(record):
+        return False
+    if (record.get("status") or "") not in OVERDUE_CLOSE_STATUSES:
+        return False
+    if int(record.get("talk_links") or 0) > 0:
+        return False
+    return event_overdue(record)
 
 
 def talks_in_progress(record: dict[str, Any]) -> bool:
@@ -516,11 +548,11 @@ def main() -> None:
     else:
         events = fetched
         filtered_keys = set()
-    by_url, by_name_start = load_conferences()
+    by_url, by_name_start, conferences = load_conferences()
     filter_note = f" | after tech+country filter: {len(events)}" if args.filter else ""
     print(f"Open CFPs: {len(fetched)}{filter_note} | Jira conferences with URL: {len(by_url)}")
 
-    created = updated = skipped = closed = removed = kept_active = errors = 0
+    created = updated = skipped = closed = overdue = removed = kept_active = errors = 0
     open_keys = {event["url_key"] for event in events}
     creates_done = 0
 
@@ -650,30 +682,46 @@ def main() -> None:
                     errors += 1
                     print(f"  ERROR {record['key']}: {exc}")
                 continue
-            # A conference that is still ahead stays in its workflow status.
-            # The Jira card is closed only after the event has passed.
-            ahead = event_still_ahead(record)
-            also_workflow = untouched(record) and not ahead
-            if cfp_closed and not also_workflow:
-                continue
+            # CFP left the open feed. Mark CFP Status now. The workflow status
+            # is closed later, 14 days after the event ends.
             if cfp_closed:
-                note = " Jira status Closed (event passed)"
-            elif also_workflow:
-                note = " + Jira status Closed"
-            elif ahead:
-                note = f" (event {record.get('start')} ahead, Jira status left as-is)"
-            else:
-                note = " (Jira status left as-is)"
+                continue
+            ahead = event_still_ahead(record)
+            note = (
+                f" (event {record.get('start')} ahead, Jira status left as-is)"
+                if ahead
+                else " (Jira status waits until 14 days after the event)"
+            )
             print(f"CLOSE {record['key']} {record['summary']}{note}")
             if not args.apply:
                 closed += 1
                 continue
             try:
-                if not cfp_closed:
-                    update_issue(record["key"], {CFP_STATUS: option("Closed")})
-                if also_workflow:
-                    transition_to_closed(record["key"])
+                update_issue(record["key"], {CFP_STATUS: option("Closed")})
                 closed += 1
+                time.sleep(0.2)
+            except Exception as exc:
+                errors += 1
+                print(f"  ERROR {record['key']}: {exc}")
+
+        workflow_closed: set[str] = set()
+        for record in conferences:
+            if record["key"] in workflow_closed or not close_after_event(record):
+                continue
+            end = event_end_date(record)
+            print(
+                f"CLOSE {record['key']} {record['summary']} "
+                f"Jira status Closed (ended {end}, {EVENT_CLOSE_GRACE_DAYS} days ago)"
+            )
+            workflow_closed.add(record["key"])
+            if not args.apply:
+                overdue += 1
+                continue
+            try:
+                if record.get("cfp_status") != "Closed":
+                    update_issue(record["key"], {CFP_STATUS: option("Closed")})
+                transition_to_closed(record["key"])
+                overdue += 1
                 time.sleep(0.2)
             except Exception as exc:
                 errors += 1
@@ -688,6 +736,7 @@ def main() -> None:
     print(f"| skipped (already in Jira, not owned): {skipped}")
     print(f"| removed: {removed}")
     print(f"| closed: {closed}")
+    print(f"| closed after event: {overdue}")
     print(f"| kept (cfp closed, talks linked): {kept_active}")
     print(f"| errors: {errors}")
     if not args.apply:

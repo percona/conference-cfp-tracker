@@ -40,13 +40,13 @@ The pipeline runs every day via GitHub Actions. developers.events already lists 
 
 ### What the sync does
 
-SPEAK already has conferences the team added by hand. The sync only touches issues it created itself (label `cfp-sync`, **CFP Source** = `developers.events`). Everything else is left alone. That is the same rule as Notion's `[CFP] Source = developers.events`.
+SPEAK already has conferences the team added by hand. Creating and updating fields is limited to cards this job created (label `cfp-sync`, **CFP Source** = `developers.events`). The 14-day workflow close also covers older imports that only have `developers-events`. A card with neither label is left alone.
 
 - **Create**: a new open CFP becomes a Conference with **CFP Status** `Open`, **CFP Source** `developers.events`, and labels `developers-events` and `cfp-sync`.
 - **Update**: only source-owned fields are touched: **CFP Deadline**, **CFP Link**, and **Technology**. **Start date**, **Finish Date**, and **Due date** are updated when the event is rescheduled, unless a manager has already edited the card. Manual triage (`Slacked`, `Manual`, notes, assignee) is kept.
-- **Reconcile**: a `cfp-sync` conference that disappears from the open feed gets **CFP Status** `Closed`. If nobody has triaged it (Jira status still `Open`, CFP Status still `Open`, no assignee), the Jira status moves to `Closed` too. Cards a manager already moved are not pulled back. If the event is still ahead and talks are already linked, the workflow is not closed: `Open` or `Closed` moves to `In Progress`, and Resolution is cleared. `Speakers Recruitment` and any other status a manager already set stay as they are.
+- **Reconcile**: see [When a card closes](#when-a-card-closes). Field updates and the workflow close are different steps.
 
-Matching is URL-based (lowercase host, no `www`, no query string, no trailing slash). If a conference changes its URL, a new issue is created and the old one is closed. Two CFPs that share one URL become one card; the later deadline is kept.
+Matching is URL-based (lowercase host, no `www`, no query string, no trailing slash). If a conference changes its URL, a new issue is created and the old `cfp-sync` card drops out of the feed. Two CFPs that share one URL become one card; the later deadline is kept. The same name and start date already in Jira skips the create, even when the URL is new.
 
 ---
 
@@ -77,15 +77,37 @@ New conferences are created in project **SPEAK**, issue type **Conference**.
 | CFP Status | `Open` while the CFP is in the feed, `Closed` when it drops out |
 | Labels | `developers-events`, `cfp-sync` |
 
-`cfp-sync` marks cards this job created. Conferences already in SPEAK are not overwritten.
+`cfp-sync` marks cards this job created. Conferences already in SPEAK are not overwritten, and their dates and CFP fields are not updated. Older imports that only have `developers-events` are still eligible for the workflow close below.
 
-On later runs, for those cards only:
+On later runs, for `cfp-sync` cards only:
 
-- **CFP Deadline**, **CFP Link**, and **Technology** are updated from the feed.
-- **Start date**, **Finish Date**, and **Due date** are updated when the event is rescheduled, unless the Jira history already has an edit from a manager.
-- When the CFP leaves the open feed, **CFP Status** becomes `Closed`. If nobody has triaged the card (Jira status still `Open`, CFP Status still `Open`, no assignee), the Jira status moves to `Closed` as well. `Slacked` and `Manual` are left in place while the CFP is still open. If the event date is still ahead and the card has linked talks, the workflow stays open for the manager: `Open` or `Closed` becomes `In Progress`, and a leftover Resolution such as `Declined` is cleared. `Speakers Recruitment` is left untouched.
+- **CFP Deadline**, **CFP Link**, and **Technology** are updated from the feed. Technology labels are merged with what is already on the card, not replaced. If CFP Status is `Closed` and the URL is back in the open feed, CFP Status returns to `Open`. `Slacked` and `Manual` are not reopened.
+- **Start date**, **Finish Date**, and **Due date** are updated when the event is rescheduled, unless the Jira changelog already has an edit this sync did not make.
 
-Matching is by conference URL (lowercase host, no `www`, no query string, no trailing slash). Two CFPs that share one URL become one card; the later deadline is kept.
+### When a card closes
+
+Two different clocks:
+
+1. **CFP leaves the open feed.** Only `cfp-sync` cards. **CFP Status** becomes `Closed`. The Jira status stays. The log says the status waits 14 days, or that it is left as-is when the start date is still today or later.
+2. **14 days after the event ends.** End date is Finish, else Due, else Start, compared with today's UTC date. Imported cards (`developers-events` or `cfp-sync`) move to Jira status `Closed` when they are still `Open`, `In Progress`, `Pending`, or `Speakers Recruitment` and have no live talk. `Slacked` and `Manual` do not keep the card. `Done`, `Closed`, and `Reports and Debriefs` are not auto-closed. A card with no end date is not closed.
+
+A live talk is a **Conf & Talk** link whose other issue is a Talk and whose status is not `Closed` or `Rejected`. `Submitted`, `Accepted`, `Done`, and `Open` all count, including a `Template:` submission. That keeps the conference open.
+
+If the start date is still ahead and a live talk is linked, the card is not closed. `Open`, `Closed`, or `In Progress` moves to `Speakers Recruitment`. Any other status a person already set stays. `In Progress` is not a column on conference board 743 (filter: start date is today or later), so a card left there is hidden.
+
+The Closed transition sets Resolution to **Declined**. That is the workflow, not a separate choice. Moving the card later does not clear it, and `resolution: null` is rejected when the field is not on the edit screen. The sync tries to clear resolution only when it moves a future card with talks back to `Speakers Recruitment`.
+
+`--filter` is off in the daily job. With `--filter`, an owned card whose URL is still in the feed but outside `scripts/filters.py` is **deleted**, not closed.
+
+This job does not create Talks, does not publish percona.community, and does not close a conference someone added by hand unless it carries `developers-events` or `cfp-sync`.
+
+### Talk dates
+
+`scripts/sync_talk_dates.py` runs on every SPEAK Talk that has a Start date or a Time, not only on imported conferences.
+
+- Due date is set to the Start date.
+- When Time is set and Start date is empty, Start date becomes the calendar date of Time, and Due date follows that day.
+- A Talk with neither is left alone.
 
 ---
 
@@ -149,10 +171,12 @@ python -m scripts.sync_jira --filter
 
 `.github/workflows/daily-update.yml` runs every day at 04:00 UTC:
 
-1. Refreshes `data/events.json`
-2. Syncs open CFPs to Jira and closes ones that dropped out of the feed
-3. Aligns Talk dates: Due date follows Start date, and a missing Start date is filled from Time
-4. Commits JSON changes back to the repo
+1. Refreshes `data/events.json` (`python -m scripts.main`)
+2. Syncs open CFPs to Jira (`python -m scripts.sync_jira --apply`, no `--filter`)
+3. Aligns Talk dates (`python -m scripts.sync_talk_dates --apply`)
+4. Commits `data/events.json` back to `main` as `github-actions[bot]` when the file changed
+
+The checkout on `main` is what runs. A local edit of `scripts/sync_jira.py` does nothing until it is merged.
 
 Trigger it manually: **Actions → Daily CFP Update → Run workflow**.
 
@@ -168,10 +192,12 @@ scripts/
   merge_diff.py       # Compares and saves to the local DB
   open_cfps.py        # Open-CFP fetch used by the Jira sync
   sync_jira.py        # Syncs to Jira SPEAK
+  sync_talk_dates.py  # Due date follows Start date on every SPEAK Talk
   filters.py          # Optional technology and country lists
   sync_notion.py      # Original Notion sync
 .github/workflows/
   daily-update.yml    # Scheduled GitHub Action
+AGENTS.md             # Rules for an agent editing this repo
 ```
 
 ---
