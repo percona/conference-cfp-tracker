@@ -21276,7 +21276,7 @@
     ],
     "external_id": "developers-events::https-events-m365-summits-de-aicopilotsummit0102juni2027::1811808000000",
     "created_at": "2026-02-18T04:40:15.313343+00:00",
-    "updated_at": "2026-12-10T04:03:49.363088+00:00",
+    "updated_at": "2026-12-11T04:04:08.299739+00:00",
     "cfp_close_date": "2026-12-21",
     "event_start_date": "2027-06-01",
     "event_end_date": "2027-06-02"
@@ -28159,7 +28159,7 @@
     "source_tags": [],
     "external_id": "developers-events::https-www-dotai-io::1824076800000",
     "created_at": "2026-04-01T04:59:55.200434+00:00",
-    "updated_at": "2026-12-10T04:03:49.364439+00:00",
+    "updated_at": "2026-12-11T04:04:08.301455+00:00",
     "cfp_close_date": "2027-05-03",
     "event_start_date": "2027-10-21"
   },
@@ -35249,7 +35249,7 @@
     ],
     "external_id": "developers-events::https-ai-ape-nl::1796601600000",
     "created_at": "2026-05-10T05:15:20.246247+00:00",
-    "updated_at": "2026-12-10T04:03:49.362785+00:00",
+    "updated_at": "2026-12-11T04:04:08.299326+00:00",
     "cfp_close_date": "2026-12-12",
     "event_start_date": "2026-12-07",
     "event_end_date": "2026-12-11"
@@ -38921,7 +38921,7 @@
     ],
     "external_id": "developers-events::https-www-planviewconnect-com::1811116800000",
     "created_at": "2026-06-02T05:37:13.784539+00:00",
-    "updated_at": "2026-12-10T04:03:49.364366+00:00",
+    "updated_at": "2026-12-11T04:04:08.301354+00:00",
     "cfp_close_date": "2027-03-24",
     "event_start_date": "2027-05-24",
     "event_end_date": "2027-05-26"
@@ -41157,7 +41157,7 @@
     ],
     "external_id": "developers-events::https-debezium-io::1796083200000",
     "created_at": "2026-07-01T05:35:30.534540+00:00",
-    "updated_at": "2026-12-10T04:03:49.363134+00:00",
+    "updated_at": "2026-12-11T04:04:08.299795+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2026-12-01"
   },
@@ -43035,7 +43035,7 @@
     ],
     "external_id": "developers-events::https-www-coderioja-com::1803686400000",
     "created_at": "2026-08-08T04:54:27.458274+00:00",
-    "updated_at": "2026-12-10T04:03:49.363875+00:00",
+    "updated_at": "2026-12-11T04:04:08.300713+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-02-27"
   },
@@ -44722,7 +44722,7 @@
     ],
     "external_id": "developers-events::https-incontrodevops-it::1804550400000",
     "created_at": "2026-09-02T04:14:27.121583+00:00",
-    "updated_at": "2026-12-10T04:03:49.362824+00:00",
+    "updated_at": "2026-12-11T04:04:08.299381+00:00",
     "cfp_close_date": "2026-12-13",
     "event_start_date": "2027-03-09"
   },
@@ -44753,7 +44753,7 @@
     ],
     "external_id": "developers-events::https-www-phpday-it::1810166400000",
     "created_at": "2026-09-02T04:14:27.121591+00:00",
-    "updated_at": "2026-12-10T04:03:49.362849+00:00",
+    "updated_at": "2026-12-11T04:04:08.299407+00:00",
     "cfp_close_date": "2026-12-13",
     "event_start_date": "2027-05-13",
     "event_end_date": "2027-05-14"
@@ -45489,7 +45489,7 @@
     ],
     "external_id": "developers-events::https-devopsdays-org-events-2027-geneva::1811203200000",
     "created_at": "2026-09-14T04:13:33.781887+00:00",
-    "updated_at": "2026-12-10T04:03:49.364136+00:00",
+    "updated_at": "2026-12-11T04:04:08.301018+00:00",
     "cfp_close_date": "2027-02-07",
     "event_start_date": "2027-05-25",
     "event_end_date": "2027-05-26"
@@ -46286,7 +46286,7 @@
     ],
     "external_id": "developers-events::https-dawn-tech-en-conferences::1805155200000",
     "created_at": "2026-09-24T04:12:30.497216+00:00",
-    "updated_at": "2026-12-10T04:03:49.362964+00:00",
+    "updated_at": "2026-12-11T04:04:08.299545+00:00",
     "cfp_close_date": "2026-12-18",
     "event_start_date": "2027-03-16",
     "event_end_date": "2027-03-19"
@@ -46318,7 +46318,7 @@
     ],
     "external_id": "developers-events::https-cyphercon-com::1805846400000",
     "created_at": "2026-09-24T04:12:30.497248+00:00",
-    "updated_at": "2026-12-10T04:03:49.363397+00:00",
+    "updated_at": "2026-12-11T04:04:08.300125+00:00",
     "cfp_close_date": "2027-01-09",
     "event_start_date": "2027-03-24",
     "event_end_date": "2027-03-25"
@@ -46350,7 +46350,7 @@
     ],
     "external_id": "developers-events::https-halfstackconf-com-phoenix::1801785600000",
     "created_at": "2026-09-24T04:12:30.497268+00:00",
-    "updated_at": "2026-12-10T04:03:49.364062+00:00",
+    "updated_at": "2026-12-11T04:04:08.300929+00:00",
     "cfp_close_date": "2027-02-05",
     "event_start_date": "2027-02-05"
   },
@@ -47610,7 +47610,7 @@
     ],
     "external_id": "developers-events::https-webdevcon-nl::1805155200000",
     "created_at": "2026-10-06T04:05:24.457515+00:00",
-    "updated_at": "2026-12-10T04:03:49.362834+00:00",
+    "updated_at": "2026-12-11T04:04:08.299395+00:00",
     "cfp_close_date": "2026-12-13",
     "event_start_date": "2027-03-16",
     "event_end_date": "2027-03-19"
@@ -47646,7 +47646,7 @@
     ],
     "external_id": "developers-events::https-powerplatformbcn-cat::1802995200000",
     "created_at": "2026-10-06T04:05:24.457527+00:00",
-    "updated_at": "2026-12-10T04:03:49.362925+00:00",
+    "updated_at": "2026-12-11T04:04:08.299497+00:00",
     "cfp_close_date": "2026-12-15",
     "event_start_date": "2027-02-19",
     "event_end_date": "2027-02-20"
@@ -47682,7 +47682,7 @@
     ],
     "external_id": "developers-events::https-appdevcon-nl::1805155200000",
     "created_at": "2026-10-06T04:05:24.457539+00:00",
-    "updated_at": "2026-12-10T04:03:49.362974+00:00",
+    "updated_at": "2026-12-11T04:04:08.299556+00:00",
     "cfp_close_date": "2026-12-18",
     "event_start_date": "2027-03-16",
     "event_end_date": "2027-03-19"
@@ -47718,7 +47718,7 @@
     ],
     "external_id": "developers-events::https-aiconference-nl::1805155200000",
     "created_at": "2026-10-06T04:05:24.457545+00:00",
-    "updated_at": "2026-12-10T04:03:49.362984+00:00",
+    "updated_at": "2026-12-11T04:04:08.299568+00:00",
     "cfp_close_date": "2026-12-18",
     "event_start_date": "2027-03-16",
     "event_end_date": "2027-03-19"
@@ -47750,7 +47750,7 @@
     ],
     "external_id": "developers-events::https-dayofdata-org-richmond::1805500800000",
     "created_at": "2026-10-06T04:05:24.457578+00:00",
-    "updated_at": "2026-12-10T04:03:49.363554+00:00",
+    "updated_at": "2026-12-11T04:04:08.300331+00:00",
     "cfp_close_date": "2027-01-15",
     "event_start_date": "2027-03-20"
   },
@@ -47781,7 +47781,7 @@
     ],
     "external_id": "developers-events::https-minutecon-org::1809043200000",
     "created_at": "2026-10-06T04:05:24.457582+00:00",
-    "updated_at": "2026-12-10T04:03:49.363604+00:00",
+    "updated_at": "2026-12-11T04:04:08.300392+00:00",
     "cfp_close_date": "2027-01-15",
     "event_start_date": "2027-04-30",
     "event_end_date": "2027-05-01"
@@ -47817,7 +47817,7 @@
     ],
     "external_id": "developers-events::https-mobilemakers-fr::1809043200000",
     "created_at": "2026-10-07T04:05:39.465008+00:00",
-    "updated_at": "2026-12-10T04:03:49.363680+00:00",
+    "updated_at": "2026-12-11T04:04:08.300485+00:00",
     "cfp_close_date": "2027-01-18",
     "event_start_date": "2027-04-30"
   },
@@ -48819,7 +48819,7 @@
     ],
     "external_id": "developers-events::https-aicodingsummit-com-asia::1807747200000",
     "created_at": "2026-10-13T04:09:25.090061+00:00",
-    "updated_at": "2026-12-10T04:03:49.363498+00:00",
+    "updated_at": "2026-12-11T04:04:08.300262+00:00",
     "cfp_close_date": "2027-01-12",
     "event_start_date": "2027-04-15",
     "event_end_date": "2027-04-19"
@@ -48886,7 +48886,7 @@
     ],
     "external_id": "developers-events::https-ai-in-production-jumpingrivers-com::1812585600000",
     "created_at": "2026-10-13T04:09:25.090104+00:00",
-    "updated_at": "2026-12-10T04:03:49.363827+00:00",
+    "updated_at": "2026-12-11T04:04:08.300664+00:00",
     "cfp_close_date": "2027-01-29",
     "event_start_date": "2027-06-10",
     "event_end_date": "2027-06-11"
@@ -48918,7 +48918,7 @@
     ],
     "external_id": "developers-events::https-pretalx-com-abct27::1803600000000",
     "created_at": "2026-10-13T04:09:25.090119+00:00",
-    "updated_at": "2026-12-10T04:03:49.364056+00:00",
+    "updated_at": "2026-12-11T04:04:08.300920+00:00",
     "cfp_close_date": "2027-02-01",
     "event_start_date": "2027-02-26",
     "event_end_date": "2027-02-27"
@@ -50218,7 +50218,7 @@
     ],
     "external_id": "developers-events::https-www-containerdays-io-containerdays-warsaw-2027::1803254400000",
     "created_at": "2026-10-14T04:05:08.423355+00:00",
-    "updated_at": "2026-12-10T04:03:49.362935+00:00",
+    "updated_at": "2026-12-11T04:04:08.299509+00:00",
     "cfp_close_date": "2026-12-15",
     "event_start_date": "2027-02-22",
     "event_end_date": "2027-02-23"
@@ -50254,7 +50254,7 @@
     ],
     "external_id": "developers-events::https-datagrillen-com::1810166400000",
     "created_at": "2026-10-14T04:05:08.423417+00:00",
-    "updated_at": "2026-12-10T04:03:49.363078+00:00",
+    "updated_at": "2026-12-11T04:04:08.299726+00:00",
     "cfp_close_date": "2026-12-20",
     "event_start_date": "2027-05-13",
     "event_end_date": "2027-05-14"
@@ -50286,7 +50286,7 @@
     ],
     "external_id": "developers-events::https-planetnix-com::1806537600000",
     "created_at": "2026-10-14T04:05:08.423439+00:00",
-    "updated_at": "2026-12-10T04:03:49.363105+00:00",
+    "updated_at": "2026-12-11T04:04:08.299759+00:00",
     "cfp_close_date": "2026-12-23",
     "event_start_date": "2027-04-01",
     "event_end_date": "2027-04-02"
@@ -50318,7 +50318,7 @@
     ],
     "external_id": "developers-events::https-bsidesrocketcity-org::1805500800000",
     "created_at": "2026-10-14T04:05:08.423458+00:00",
-    "updated_at": "2026-12-10T04:03:49.363155+00:00",
+    "updated_at": "2026-12-11T04:04:08.299823+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2027-03-20"
   },
@@ -50349,7 +50349,7 @@
     ],
     "external_id": "developers-events::https-sessionize-com-bsidesok-2027::1806883200000",
     "created_at": "2026-10-14T04:05:08.423466+00:00",
-    "updated_at": "2026-12-10T04:03:49.363170+00:00",
+    "updated_at": "2026-12-11T04:04:08.299843+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2027-04-05",
     "event_end_date": "2027-04-09"
@@ -50385,7 +50385,7 @@
     ],
     "external_id": "developers-events::https-www-devopsdays-ch::1807660800000",
     "created_at": "2026-10-14T04:05:08.423488+00:00",
-    "updated_at": "2026-12-10T04:03:49.363188+00:00",
+    "updated_at": "2026-12-11T04:04:08.299866+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2027-04-14",
     "event_end_date": "2027-04-15"
@@ -50417,7 +50417,7 @@
     ],
     "external_id": "developers-events::https-sqlday-pl-en::1809907200000",
     "created_at": "2026-10-14T04:05:08.423499+00:00",
-    "updated_at": "2026-12-10T04:03:49.363214+00:00",
+    "updated_at": "2026-12-11T04:04:08.299898+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2027-05-10",
     "event_end_date": "2027-05-12"
@@ -50453,7 +50453,7 @@
     ],
     "external_id": "developers-events::https-devopsdays-org-events-2027-raleigh::1808784000000",
     "created_at": "2026-10-14T04:05:08.423509+00:00",
-    "updated_at": "2026-12-10T04:03:49.363266+00:00",
+    "updated_at": "2026-12-11T04:04:08.299961+00:00",
     "cfp_close_date": "2027-01-01",
     "event_start_date": "2027-04-27",
     "event_end_date": "2027-04-28"
@@ -50489,7 +50489,7 @@
     ],
     "external_id": "developers-events::https-events-m365-summits-de-powersummit1415juli2026::1815436800000",
     "created_at": "2026-10-14T04:05:08.423520+00:00",
-    "updated_at": "2026-12-10T04:03:49.363275+00:00",
+    "updated_at": "2026-12-11T04:04:08.299973+00:00",
     "cfp_close_date": "2027-01-01",
     "event_start_date": "2027-07-13",
     "event_end_date": "2027-07-14"
@@ -50521,7 +50521,7 @@
     ],
     "external_id": "developers-events::https-www-aicontextseries-com-new-york::1805155200000",
     "created_at": "2026-10-14T04:05:08.423532+00:00",
-    "updated_at": "2026-12-10T04:03:49.363320+00:00",
+    "updated_at": "2026-12-11T04:04:08.300029+00:00",
     "cfp_close_date": "2027-01-04",
     "event_start_date": "2027-03-16",
     "event_end_date": "2027-03-17"
@@ -50557,7 +50557,7 @@
     ],
     "external_id": "developers-events::https-reactsummit-asia::1807747200000",
     "created_at": "2026-10-14T04:05:08.423542+00:00",
-    "updated_at": "2026-12-10T04:03:49.363330+00:00",
+    "updated_at": "2026-12-11T04:04:08.300040+00:00",
     "cfp_close_date": "2027-01-04",
     "event_start_date": "2027-04-15",
     "event_end_date": "2027-04-19"
@@ -50589,7 +50589,7 @@
     ],
     "external_id": "developers-events::https-wpninjas-no::1810771200000",
     "created_at": "2026-10-14T04:05:08.423552+00:00",
-    "updated_at": "2026-12-10T04:03:49.363373+00:00",
+    "updated_at": "2026-12-11T04:04:08.300093+00:00",
     "cfp_close_date": "2027-01-08",
     "event_start_date": "2027-05-20"
   },
@@ -50620,7 +50620,7 @@
     ],
     "external_id": "developers-events::https-hackersmang-org::1800057600000",
     "created_at": "2026-10-14T04:05:08.423560+00:00",
-    "updated_at": "2026-12-10T04:03:49.363388+00:00",
+    "updated_at": "2026-12-11T04:04:08.300114+00:00",
     "cfp_close_date": "2027-01-09",
     "event_start_date": "2027-01-16"
   },
@@ -50651,7 +50651,7 @@
     ],
     "external_id": "developers-events::https-2027-rustweek-org::1811116800000",
     "created_at": "2026-10-14T04:05:08.423579+00:00",
-    "updated_at": "2026-12-10T04:03:49.363451+00:00",
+    "updated_at": "2026-12-11T04:04:08.300205+00:00",
     "cfp_close_date": "2027-01-10",
     "event_start_date": "2027-05-24",
     "event_end_date": "2027-05-29"
@@ -50687,7 +50687,7 @@
     ],
     "external_id": "developers-events::https-2027-pg-data-org::1812672000000",
     "created_at": "2026-10-14T04:05:08.423590+00:00",
-    "updated_at": "2026-12-10T04:03:49.363489+00:00",
+    "updated_at": "2026-12-11T04:04:08.300251+00:00",
     "cfp_close_date": "2027-01-11",
     "event_start_date": "2027-06-11",
     "event_end_date": "2027-06-12"
@@ -50719,7 +50719,7 @@
     ],
     "external_id": "developers-events::https-pycon-lt-2027::1808870400000",
     "created_at": "2026-10-14T04:05:08.423611+00:00",
-    "updated_at": "2026-12-10T04:03:49.363515+00:00",
+    "updated_at": "2026-12-11T04:04:08.300284+00:00",
     "cfp_close_date": "2027-01-13",
     "event_start_date": "2027-04-28",
     "event_end_date": "2027-04-30"
@@ -50795,7 +50795,7 @@
     ],
     "external_id": "developers-events::https-datasaturdays-com-dashboard::1807315200000",
     "created_at": "2026-10-14T04:05:08.423690+00:00",
-    "updated_at": "2026-12-10T04:03:49.363852+00:00",
+    "updated_at": "2026-12-11T04:04:08.300695+00:00",
     "cfp_close_date": "2027-01-30",
     "event_start_date": "2027-04-10"
   },
@@ -50826,7 +50826,7 @@
     ],
     "external_id": "developers-events::https-sessionize-com-data-saturday-93-brisbane-2027::1806710400000",
     "created_at": "2026-10-14T04:05:08.423707+00:00",
-    "updated_at": "2026-12-10T04:03:49.363923+00:00",
+    "updated_at": "2026-12-11T04:04:08.300769+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-04-03"
   },
@@ -50861,7 +50861,7 @@
     ],
     "external_id": "developers-events::https-dodnashville-com::1810771200000",
     "created_at": "2026-10-14T04:05:08.423714+00:00",
-    "updated_at": "2026-12-10T04:03:49.364008+00:00",
+    "updated_at": "2026-12-11T04:04:08.300870+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-05-20",
     "event_end_date": "2027-05-21"
@@ -50893,7 +50893,7 @@
     ],
     "external_id": "developers-events::https-www-oaiconference-com::1806451200000",
     "created_at": "2026-10-14T04:05:08.423755+00:00",
-    "updated_at": "2026-12-10T04:03:49.364235+00:00",
+    "updated_at": "2026-12-11T04:04:08.301195+00:00",
     "cfp_close_date": "2027-02-28",
     "event_start_date": "2027-03-31",
     "event_end_date": "2027-04-01"
@@ -50929,7 +50929,7 @@
     ],
     "external_id": "developers-events::https-cloudnativesummit-de::1812931200000",
     "created_at": "2026-10-14T04:05:08.423765+00:00",
-    "updated_at": "2026-12-10T04:03:49.364275+00:00",
+    "updated_at": "2026-12-11T04:04:08.301246+00:00",
     "cfp_close_date": "2027-02-28",
     "event_start_date": "2027-06-14",
     "event_end_date": "2027-06-15"
@@ -50965,7 +50965,7 @@
     ],
     "external_id": "developers-events::https-escconf-com::1820448000000",
     "created_at": "2026-10-14T04:05:08.423787+00:00",
-    "updated_at": "2026-12-10T04:03:49.364401+00:00",
+    "updated_at": "2026-12-11T04:04:08.301403+00:00",
     "cfp_close_date": "2027-03-31",
     "event_start_date": "2027-09-09"
   },
@@ -50996,7 +50996,7 @@
     ],
     "external_id": "developers-events::https-normandie-ai::1814486400000",
     "created_at": "2026-10-14T04:05:08.423795+00:00",
-    "updated_at": "2026-12-10T04:03:49.364447+00:00",
+    "updated_at": "2026-12-11T04:04:08.301464+00:00",
     "cfp_close_date": "2027-05-13",
     "event_start_date": "2027-07-02"
   },
@@ -51027,7 +51027,7 @@
     ],
     "external_id": "developers-events::https-www-eventbrite-com-e-2000484907209::1819670400000",
     "created_at": "2026-10-14T04:05:08.423803+00:00",
-    "updated_at": "2026-12-10T04:03:49.364473+00:00",
+    "updated_at": "2026-12-11T04:04:08.301495+00:00",
     "cfp_close_date": "2027-05-31",
     "event_start_date": "2027-08-31",
     "event_end_date": "2027-09-01"
@@ -51059,7 +51059,7 @@
     ],
     "external_id": "developers-events::https-bsideskrakow-pl::1821225600000",
     "created_at": "2026-10-14T04:05:08.423813+00:00",
-    "updated_at": "2026-12-10T04:03:49.364489+00:00",
+    "updated_at": "2026-12-11T04:04:08.301515+00:00",
     "cfp_close_date": "2027-06-30",
     "event_start_date": "2027-09-18"
   },
@@ -51090,7 +51090,7 @@
     ],
     "external_id": "developers-events::https-cloudcodeoost-nl::1794441600000",
     "created_at": "2026-10-14T04:05:08.423821+00:00",
-    "updated_at": "2026-12-10T04:03:49.364512+00:00",
+    "updated_at": "2026-12-11T04:04:08.301544+00:00",
     "cfp_close_date": "2027-09-22",
     "event_start_date": "2026-11-12"
   },
@@ -51291,7 +51291,7 @@
     ],
     "external_id": "developers-events::https-www-bsidessf-org::1806710400000",
     "created_at": "2026-10-15T04:04:32.509350+00:00",
-    "updated_at": "2026-12-10T04:03:49.363049+00:00",
+    "updated_at": "2026-12-11T04:04:08.299691+00:00",
     "cfp_close_date": "2026-12-20",
     "event_start_date": "2027-04-03",
     "event_end_date": "2027-04-04"
@@ -51323,7 +51323,7 @@
     ],
     "external_id": "developers-events::https-www-atlseccon-com::1807142400000",
     "created_at": "2026-10-15T04:04:32.509458+00:00",
-    "updated_at": "2026-12-10T04:03:49.363247+00:00",
+    "updated_at": "2026-12-11T04:04:08.299939+00:00",
     "cfp_close_date": "2027-01-01",
     "event_start_date": "2027-04-08",
     "event_end_date": "2027-04-09"
@@ -51363,7 +51363,7 @@
     ],
     "external_id": "developers-events::https-grafana-com-events-grafanacon::1808784000000",
     "created_at": "2026-10-15T04:04:32.509581+00:00",
-    "updated_at": "2026-12-10T04:03:49.363470+00:00",
+    "updated_at": "2026-12-11T04:04:08.300228+00:00",
     "cfp_close_date": "2027-01-11",
     "event_start_date": "2027-04-27",
     "event_end_date": "2027-04-29"
@@ -51399,7 +51399,7 @@
     ],
     "external_id": "developers-events::https-dddeurope-com::1811721600000",
     "created_at": "2026-10-15T04:04:32.509669+00:00",
-    "updated_at": "2026-12-10T04:03:49.363649+00:00",
+    "updated_at": "2026-12-11T04:04:08.300448+00:00",
     "cfp_close_date": "2027-01-17",
     "event_start_date": "2027-05-31",
     "event_end_date": "2027-06-04"
@@ -51431,7 +51431,7 @@
     ],
     "external_id": "developers-events::https-spanarena-eu::1807660800000",
     "created_at": "2026-10-15T04:04:32.509777+00:00",
-    "updated_at": "2026-12-10T04:03:49.364160+00:00",
+    "updated_at": "2026-12-11T04:04:08.301075+00:00",
     "cfp_close_date": "2027-02-14",
     "event_start_date": "2027-04-14",
     "event_end_date": "2027-04-16"
@@ -52319,7 +52319,7 @@
     ],
     "external_id": "developers-events::https-datamindssaturday-be::1803686400000",
     "created_at": "2026-10-17T04:04:18.270325+00:00",
-    "updated_at": "2026-12-10T04:03:49.362816+00:00",
+    "updated_at": "2026-12-11T04:04:08.299371+00:00",
     "cfp_close_date": "2026-12-13",
     "event_start_date": "2027-02-27"
   },
@@ -52342,7 +52342,7 @@
     ],
     "external_id": "developers-events::https-sessionize-com-eventos-albacete-2026::1798675200000",
     "created_at": "2026-10-17T04:04:18.270347+00:00",
-    "updated_at": "2026-12-10T04:03:49.362915+00:00",
+    "updated_at": "2026-12-11T04:04:08.299484+00:00",
     "cfp_close_date": "2026-12-15",
     "event_start_date": "2026-12-31"
   },
@@ -52373,7 +52373,7 @@
     ],
     "external_id": "developers-events::https-www-eduwebsummit-com::1813363200000",
     "created_at": "2026-10-17T04:04:18.270383+00:00",
-    "updated_at": "2026-12-10T04:03:49.363011+00:00",
+    "updated_at": "2026-12-11T04:04:08.299600+00:00",
     "cfp_close_date": "2026-12-18",
     "event_start_date": "2027-06-19",
     "event_end_date": "2027-06-22"
@@ -52397,7 +52397,7 @@
     ],
     "external_id": "developers-events::https-www-bsidessd-org::1806105600000",
     "created_at": "2026-10-17T04:04:18.270389+00:00",
-    "updated_at": "2026-12-10T04:03:49.363040+00:00",
+    "updated_at": "2026-12-11T04:04:08.299678+00:00",
     "cfp_close_date": "2026-12-20",
     "event_start_date": "2027-03-27"
   },
@@ -52420,7 +52420,7 @@
     ],
     "external_id": "developers-events::https-cloud-native-pe::1795824000000",
     "created_at": "2026-10-17T04:04:18.270421+00:00",
-    "updated_at": "2026-12-10T04:03:49.363126+00:00",
+    "updated_at": "2026-12-11T04:04:08.299786+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2026-11-28"
   },
@@ -52443,7 +52443,7 @@
     ],
     "external_id": "developers-events::https-sessionize-com-m365-community-day-st-louis-2027::1803600000000",
     "created_at": "2026-10-17T04:04:18.270431+00:00",
-    "updated_at": "2026-12-10T04:03:49.363148+00:00",
+    "updated_at": "2026-12-11T04:04:08.299814+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2027-02-26"
   },
@@ -52466,7 +52466,7 @@
     ],
     "external_id": "developers-events::https-socialdevelopersclub-de::1805500800000",
     "created_at": "2026-10-17T04:04:18.270440+00:00",
-    "updated_at": "2026-12-10T04:03:49.363161+00:00",
+    "updated_at": "2026-12-11T04:04:08.299832+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2027-03-20"
   },
@@ -52489,7 +52489,7 @@
     ],
     "external_id": "developers-events::https-bsidesprg-cz::1807056000000",
     "created_at": "2026-10-17T04:04:18.270451+00:00",
-    "updated_at": "2026-12-10T04:03:49.363179+00:00",
+    "updated_at": "2026-12-11T04:04:08.299855+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2027-04-07",
     "event_end_date": "2027-04-08"
@@ -52525,7 +52525,7 @@
     ],
     "external_id": "developers-events::https-datasaturdays-com-event-20260613-datasaturday0075::1812758400000",
     "created_at": "2026-10-17T04:04:18.270470+00:00",
-    "updated_at": "2026-12-10T04:03:49.363230+00:00",
+    "updated_at": "2026-12-11T04:04:08.299918+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2027-06-12"
   },
@@ -52548,7 +52548,7 @@
     ],
     "external_id": "developers-events::https-www-webdayconf-it::1805932800000",
     "created_at": "2026-10-17T04:04:18.270523+00:00",
-    "updated_at": "2026-12-10T04:03:49.363433+00:00",
+    "updated_at": "2026-12-11T04:04:08.300182+00:00",
     "cfp_close_date": "2027-01-10",
     "event_start_date": "2027-03-25"
   },
@@ -52583,7 +52583,7 @@
     ],
     "external_id": "developers-events::https-www-eoes-co-uk::1809043200000",
     "created_at": "2026-10-17T04:04:18.270558+00:00",
-    "updated_at": "2026-12-10T04:03:49.363533+00:00",
+    "updated_at": "2026-12-11T04:04:08.300306+00:00",
     "cfp_close_date": "2027-01-14",
     "event_start_date": "2027-04-30",
     "event_end_date": "2027-05-01"
@@ -52655,7 +52655,7 @@
     ],
     "external_id": "developers-events::https-linuxfestnorthwest-org::1808438400000",
     "created_at": "2026-10-17T04:04:18.270574+00:00",
-    "updated_at": "2026-12-10T04:03:49.363593+00:00",
+    "updated_at": "2026-12-11T04:04:08.300381+00:00",
     "cfp_close_date": "2027-01-15",
     "event_start_date": "2027-04-23",
     "event_end_date": "2027-04-25"
@@ -52695,7 +52695,7 @@
     ],
     "external_id": "developers-events::https-events-linuxfoundation-org-hpsf-conference::1807488000000",
     "created_at": "2026-10-17T04:04:18.270596+00:00",
-    "updated_at": "2026-12-10T04:03:49.363621+00:00",
+    "updated_at": "2026-12-11T04:04:08.300414+00:00",
     "cfp_close_date": "2027-01-17",
     "event_start_date": "2027-04-12",
     "event_end_date": "2027-04-16"
@@ -52731,7 +52731,7 @@
     ],
     "external_id": "developers-events::https-devopsdays-org-events-2027-atlanta::1808179200000",
     "created_at": "2026-10-17T04:04:18.270618+00:00",
-    "updated_at": "2026-12-10T04:03:49.363704+00:00",
+    "updated_at": "2026-12-11T04:04:08.300515+00:00",
     "cfp_close_date": "2027-01-19",
     "event_start_date": "2027-04-20",
     "event_end_date": "2027-04-21"
@@ -52755,7 +52755,7 @@
     ],
     "external_id": "developers-events::https-www-bsideszagreb-com::1804204800000",
     "created_at": "2026-10-17T04:04:18.270624+00:00",
-    "updated_at": "2026-12-10T04:03:49.363745+00:00",
+    "updated_at": "2026-12-11T04:04:08.300565+00:00",
     "cfp_close_date": "2027-01-23",
     "event_start_date": "2027-03-05"
   },
@@ -52778,7 +52778,7 @@
     ],
     "external_id": "developers-events::https-securitybsides-bg::1806019200000",
     "created_at": "2026-10-17T04:04:18.270644+00:00",
-    "updated_at": "2026-12-10T04:03:49.363910+00:00",
+    "updated_at": "2026-12-11T04:04:08.300752+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-03-26",
     "event_end_date": "2027-03-28"
@@ -52802,7 +52802,7 @@
     ],
     "external_id": "developers-events::https-bsidesgrunn-org::1807228800000",
     "created_at": "2026-10-17T04:04:18.270658+00:00",
-    "updated_at": "2026-12-10T04:03:49.363940+00:00",
+    "updated_at": "2026-12-11T04:04:08.300788+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-04-09"
   },
@@ -52837,7 +52837,7 @@
     ],
     "external_id": "developers-events::https-replay-temporal-io::1810512000000",
     "created_at": "2026-10-17T04:04:18.270663+00:00",
-    "updated_at": "2026-12-10T04:03:49.363990+00:00",
+    "updated_at": "2026-12-11T04:04:08.300848+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-05-17",
     "event_end_date": "2027-05-19"
@@ -52869,7 +52869,7 @@
     ],
     "external_id": "developers-events::https-jprime-io::1810684800000",
     "created_at": "2026-10-17T04:04:18.270725+00:00",
-    "updated_at": "2026-12-10T04:03:49.364179+00:00",
+    "updated_at": "2026-12-11T04:04:08.301098+00:00",
     "cfp_close_date": "2027-02-15",
     "event_start_date": "2027-05-19",
     "event_end_date": "2027-05-20"
@@ -52905,7 +52905,7 @@
     ],
     "external_id": "developers-events::https-euctech-no::1811894400000",
     "created_at": "2026-10-17T04:04:18.270766+00:00",
-    "updated_at": "2026-12-10T04:03:49.364456+00:00",
+    "updated_at": "2026-12-11T04:04:08.301475+00:00",
     "cfp_close_date": "2027-05-14",
     "event_start_date": "2027-06-02",
     "event_end_date": "2027-06-04"
@@ -53411,7 +53411,7 @@
     ],
     "external_id": "developers-events::https-espc-tech-conference-eppc-2027::1812931200000",
     "created_at": "2026-10-23T04:04:42.237346+00:00",
-    "updated_at": "2026-12-10T04:03:49.363524+00:00",
+    "updated_at": "2026-12-11T04:04:08.300295+00:00",
     "cfp_close_date": "2027-01-13",
     "event_start_date": "2027-06-14",
     "event_end_date": "2027-06-17"
@@ -53447,7 +53447,7 @@
     ],
     "external_id": "developers-events::https-platmosphere-com::1810598400000",
     "created_at": "2026-10-23T04:04:42.237435+00:00",
-    "updated_at": "2026-12-10T04:03:49.363770+00:00",
+    "updated_at": "2026-12-11T04:04:08.300595+00:00",
     "cfp_close_date": "2027-01-24",
     "event_start_date": "2027-05-18"
   },
@@ -53482,7 +53482,7 @@
     ],
     "external_id": "developers-events::https-datapointprague-com::1810684800000",
     "created_at": "2026-10-23T04:04:42.237494+00:00",
-    "updated_at": "2026-12-10T04:03:49.363999+00:00",
+    "updated_at": "2026-12-11T04:04:08.300859+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-05-19",
     "event_end_date": "2027-05-20"
@@ -53518,7 +53518,7 @@
     ],
     "external_id": "developers-events::https-innovateqaevents-com::1809388800000",
     "created_at": "2026-10-23T04:04:42.237553+00:00",
-    "updated_at": "2026-12-10T04:03:49.364195+00:00",
+    "updated_at": "2026-12-11T04:04:08.301118+00:00",
     "cfp_close_date": "2027-02-17",
     "event_start_date": "2027-05-04",
     "event_end_date": "2027-05-06"
@@ -53554,7 +53554,7 @@
     ],
     "external_id": "developers-events::https-gophercamp-cz::1808352000000",
     "created_at": "2026-10-23T04:04:42.237571+00:00",
-    "updated_at": "2026-12-10T04:03:49.364251+00:00",
+    "updated_at": "2026-12-11T04:04:08.301214+00:00",
     "cfp_close_date": "2027-02-28",
     "event_start_date": "2027-04-22",
     "event_end_date": "2027-04-23"
@@ -53590,7 +53590,7 @@
     ],
     "external_id": "developers-events::https-k1nd4sus-it-events-milan0day2026::1810771200000",
     "created_at": "2026-10-23T04:04:42.237620+00:00",
-    "updated_at": "2026-12-10T04:03:49.364464+00:00",
+    "updated_at": "2026-12-11T04:04:08.301484+00:00",
     "cfp_close_date": "2027-05-20",
     "event_start_date": "2027-05-20"
   },
@@ -53967,7 +53967,7 @@
     ],
     "external_id": "developers-events::https-pretalx-com-openembedded-workshop-2027::1801440000000",
     "created_at": "2026-10-25T04:04:08.374273+00:00",
-    "updated_at": "2026-12-10T04:03:49.363033+00:00",
+    "updated_at": "2026-12-11T04:04:08.299630+00:00",
     "cfp_close_date": "2026-12-20",
     "event_start_date": "2027-02-01"
   },
@@ -54361,7 +54361,7 @@
     ],
     "external_id": "developers-events::https-www-sunseccon-org-2027::1806537600000",
     "created_at": "2026-11-01T04:03:38.951356+00:00",
-    "updated_at": "2026-12-10T04:03:49.362945+00:00",
+    "updated_at": "2026-12-11T04:04:08.299521+00:00",
     "cfp_close_date": "2026-12-15",
     "event_start_date": "2027-04-01",
     "event_end_date": "2027-04-02"
@@ -54397,7 +54397,7 @@
     ],
     "external_id": "developers-events::https-jnation-pt::1811203200000",
     "created_at": "2026-11-01T04:03:38.951662+00:00",
-    "updated_at": "2026-12-10T04:03:49.363382+00:00",
+    "updated_at": "2026-12-11T04:04:08.300105+00:00",
     "cfp_close_date": "2027-01-08",
     "event_start_date": "2027-05-25",
     "event_end_date": "2027-05-26"
@@ -54433,7 +54433,7 @@
     ],
     "external_id": "developers-events::https-secretcon-com::1809561600000",
     "created_at": "2026-11-01T04:03:38.952141+00:00",
-    "updated_at": "2026-12-10T04:03:49.364410+00:00",
+    "updated_at": "2026-12-11T04:04:08.301414+00:00",
     "cfp_close_date": "2027-04-03",
     "event_start_date": "2027-05-06",
     "event_end_date": "2027-05-07"
@@ -54508,7 +54508,7 @@
     ],
     "external_id": "developers-events::https-bsidescharm-org::1808524800000",
     "created_at": "2026-11-02T04:03:38.895409+00:00",
-    "updated_at": "2026-12-10T04:03:49.363981+00:00",
+    "updated_at": "2026-12-11T04:04:08.300837+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-04-24",
     "event_end_date": "2027-04-25"
@@ -54587,7 +54587,7 @@
     ],
     "external_id": "developers-events::https-twincities-techhub-lovable-app-about::1798675200000",
     "created_at": "2026-11-03T04:03:38.708370+00:00",
-    "updated_at": "2026-12-10T04:03:49.363140+00:00",
+    "updated_at": "2026-12-11T04:04:08.299805+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2026-12-31"
   },
@@ -54622,7 +54622,7 @@
     ],
     "external_id": "developers-events::https-sgftechcouncil-com-squared::1806451200000",
     "created_at": "2026-11-03T04:03:38.708670+00:00",
-    "updated_at": "2026-12-10T04:03:49.363777+00:00",
+    "updated_at": "2026-12-11T04:04:08.300604+00:00",
     "cfp_close_date": "2027-01-25",
     "event_start_date": "2027-03-31"
   },
@@ -54752,7 +54752,7 @@
     ],
     "external_id": "developers-events::https-www-ow2con-org::1811203200000",
     "created_at": "2026-11-06T04:03:44.779570+00:00",
-    "updated_at": "2026-12-10T04:03:49.364025+00:00",
+    "updated_at": "2026-12-11T04:04:08.300890+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-05-25",
     "event_end_date": "2027-05-26"
@@ -54788,7 +54788,7 @@
     ],
     "external_id": "developers-events::https-opendatahub-com-events-day27::1810166400000",
     "created_at": "2026-11-06T04:03:44.779593+00:00",
-    "updated_at": "2026-12-10T04:03:49.364142+00:00",
+    "updated_at": "2026-12-11T04:04:08.301028+00:00",
     "cfp_close_date": "2027-02-08",
     "event_start_date": "2027-05-13"
   },
@@ -55286,7 +55286,7 @@
     ],
     "external_id": "developers-events::https-www-elixirconf-eu::1808352000000",
     "created_at": "2026-11-08T04:03:18.749515+00:00",
-    "updated_at": "2026-12-10T04:03:49.362955+00:00",
+    "updated_at": "2026-12-11T04:04:08.299533+00:00",
     "cfp_close_date": "2026-12-15",
     "event_start_date": "2027-04-22",
     "event_end_date": "2027-04-23"
@@ -55322,7 +55322,7 @@
     ],
     "external_id": "developers-events::https-venice-pydata-org-pydata-venice-day-27::1803686400000",
     "created_at": "2026-11-08T04:03:18.749639+00:00",
-    "updated_at": "2026-12-10T04:03:49.363095+00:00",
+    "updated_at": "2026-12-11T04:04:08.299748+00:00",
     "cfp_close_date": "2026-12-22",
     "event_start_date": "2027-02-27"
   },
@@ -55365,7 +55365,7 @@
     ],
     "external_id": "developers-events::https-ndac-community::1803081600000",
     "created_at": "2026-11-08T04:03:18.749659+00:00",
-    "updated_at": "2026-12-10T04:03:49.363120+00:00",
+    "updated_at": "2026-12-11T04:04:08.299777+00:00",
     "cfp_close_date": "2026-12-30",
     "event_start_date": "2027-02-20"
   },
@@ -55396,7 +55396,7 @@
     ],
     "external_id": "developers-events::https-womenintechmalaga-com::1808352000000",
     "created_at": "2026-11-08T04:03:18.749758+00:00",
-    "updated_at": "2026-12-10T04:03:49.363204+00:00",
+    "updated_at": "2026-12-11T04:04:08.299887+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2027-04-22"
   },
@@ -55431,7 +55431,7 @@
     ],
     "external_id": "developers-events::https-devjvm-com::1807315200000",
     "created_at": "2026-11-10T04:03:35.710641+00:00",
-    "updated_at": "2026-12-10T04:03:49.362991+00:00",
+    "updated_at": "2026-12-11T04:04:08.299577+00:00",
     "cfp_close_date": "2026-12-18",
     "event_start_date": "2027-04-10"
   },
@@ -55466,7 +55466,7 @@
     ],
     "external_id": "developers-events::https-www-arcofai-com::1808092800000",
     "created_at": "2026-11-10T04:03:35.710651+00:00",
-    "updated_at": "2026-12-10T04:03:49.363001+00:00",
+    "updated_at": "2026-12-11T04:04:08.299589+00:00",
     "cfp_close_date": "2026-12-18",
     "event_start_date": "2027-04-19",
     "event_end_date": "2027-04-22"
@@ -55502,7 +55502,7 @@
     ],
     "external_id": "developers-events::https-hamburg-python-pizza::1803686400000",
     "created_at": "2026-11-10T04:03:35.710990+00:00",
-    "updated_at": "2026-12-10T04:03:49.363411+00:00",
+    "updated_at": "2026-12-11T04:04:08.300142+00:00",
     "cfp_close_date": "2027-01-10",
     "event_start_date": "2027-02-27"
   },
@@ -55840,7 +55840,7 @@
     ],
     "external_id": "developers-events::https-conferences-codemotion-com-madrid::1810080000000",
     "created_at": "2026-11-16T04:03:38.643885+00:00",
-    "updated_at": "2026-12-10T04:03:49.363640+00:00",
+    "updated_at": "2026-12-11T04:04:08.300437+00:00",
     "cfp_close_date": "2027-01-17",
     "event_start_date": "2027-05-12",
     "event_end_date": "2027-05-13"
@@ -56219,7 +56219,7 @@
     ],
     "external_id": "developers-events::https-www-silicon-saxony-day-de::1812412800000",
     "created_at": "2026-11-16T04:03:38.644226+00:00",
-    "updated_at": "2026-12-10T04:03:49.362861+00:00",
+    "updated_at": "2026-12-11T04:04:08.299426+00:00",
     "cfp_close_date": "2026-12-13",
     "event_start_date": "2027-06-08",
     "event_end_date": "2027-06-09"
@@ -56251,7 +56251,7 @@
     ],
     "external_id": "developers-events::https-dotnetliguria-net::1797552000000",
     "created_at": "2026-11-16T04:03:38.644235+00:00",
-    "updated_at": "2026-12-10T04:03:49.362878+00:00",
+    "updated_at": "2026-12-11T04:04:08.299436+00:00",
     "cfp_close_date": "2026-12-14",
     "event_start_date": "2026-12-18"
   },
@@ -56290,7 +56290,7 @@
     ],
     "external_id": "developers-events::https-vslive-com-events-microsofthq-2027-home-aspx::1817164800000",
     "created_at": "2026-11-16T04:03:38.644242+00:00",
-    "updated_at": "2026-12-10T04:03:49.362898+00:00",
+    "updated_at": "2026-12-11T04:04:08.299462+00:00",
     "cfp_close_date": "2026-12-14",
     "event_start_date": "2027-08-02",
     "event_end_date": "2027-08-06"
@@ -56322,7 +56322,7 @@
     ],
     "external_id": "developers-events::https-techmentorevents-com-events-microsofthq-2027-home-aspx::1817769600000",
     "created_at": "2026-11-16T04:03:38.644251+00:00",
-    "updated_at": "2026-12-10T04:03:49.362908+00:00",
+    "updated_at": "2026-12-11T04:04:08.299475+00:00",
     "cfp_close_date": "2026-12-14",
     "event_start_date": "2027-08-09",
     "event_end_date": "2027-08-13"
@@ -56358,7 +56358,7 @@
     ],
     "external_id": "developers-events::https-neo4j-com-nodes-ai::1807747200000",
     "created_at": "2026-11-16T04:03:38.644364+00:00",
-    "updated_at": "2026-12-10T04:03:49.363017+00:00",
+    "updated_at": "2026-12-11T04:04:08.299609+00:00",
     "cfp_close_date": "2026-12-19",
     "event_start_date": "2027-04-15"
   },
@@ -56389,7 +56389,7 @@
     ],
     "external_id": "developers-events::https-sessionize-com-ntd-2027::1811894400000",
     "created_at": "2026-11-16T04:03:38.644551+00:00",
-    "updated_at": "2026-12-10T04:03:49.363223+00:00",
+    "updated_at": "2026-12-11T04:04:08.299909+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2027-06-02",
     "event_end_date": "2027-06-03"
@@ -56421,7 +56421,7 @@
     ],
     "external_id": "developers-events::https-directionsna-com::1807920000000",
     "created_at": "2026-11-16T04:03:38.644578+00:00",
-    "updated_at": "2026-12-10T04:03:49.363256+00:00",
+    "updated_at": "2026-12-11T04:04:08.299950+00:00",
     "cfp_close_date": "2027-01-01",
     "event_start_date": "2027-04-17",
     "event_end_date": "2027-04-20"
@@ -56457,7 +56457,7 @@
     ],
     "external_id": "developers-events::https-events-teams-microsoft-com-event-12b6322d-fa03-4f5d-8da2-6082a7bef4c0-c35399f0-5ea9-4b99-b28c-2e01481c1b07::1802995200000",
     "created_at": "2026-11-16T04:03:38.644608+00:00",
-    "updated_at": "2026-12-10T04:03:49.363282+00:00",
+    "updated_at": "2026-12-11T04:04:08.299981+00:00",
     "cfp_close_date": "2027-01-03",
     "event_start_date": "2027-02-19"
   },
@@ -56488,7 +56488,7 @@
     ],
     "external_id": "developers-events::https-bsideskrs-no::1812067200000",
     "created_at": "2026-11-16T04:03:38.644615+00:00",
-    "updated_at": "2026-12-10T04:03:49.363304+00:00",
+    "updated_at": "2026-12-11T04:04:08.300009+00:00",
     "cfp_close_date": "2027-01-03",
     "event_start_date": "2027-06-04"
   },
@@ -56523,7 +56523,7 @@
     ],
     "external_id": "developers-events::https-gppb-bulgaria-2027-eventbrite-com::1803081600000",
     "created_at": "2026-11-16T04:03:38.644622+00:00",
-    "updated_at": "2026-12-10T04:03:49.363311+00:00",
+    "updated_at": "2026-12-11T04:04:08.300017+00:00",
     "cfp_close_date": "2027-01-04",
     "event_start_date": "2027-02-20"
   },
@@ -56558,7 +56558,7 @@
     ],
     "external_id": "developers-events::http-www-sceniccitysummit-com::1816214400000",
     "created_at": "2026-11-16T04:03:38.644650+00:00",
-    "updated_at": "2026-12-10T04:03:49.363345+00:00",
+    "updated_at": "2026-12-11T04:04:08.300059+00:00",
     "cfp_close_date": "2027-01-06",
     "event_start_date": "2027-07-22",
     "event_end_date": "2027-07-23"
@@ -56594,7 +56594,7 @@
     ],
     "external_id": "developers-events::https-festival-hfd-digital::1812412800000",
     "created_at": "2026-11-16T04:03:38.644733+00:00",
-    "updated_at": "2026-12-10T04:03:49.363479+00:00",
+    "updated_at": "2026-12-11T04:04:08.300239+00:00",
     "cfp_close_date": "2027-01-11",
     "event_start_date": "2027-06-08",
     "event_end_date": "2027-06-10"
@@ -56630,7 +56630,7 @@
     ],
     "external_id": "developers-events::https-www-powerplatformbootcamp-com-2027-location-detail::1802995200000",
     "created_at": "2026-11-16T04:03:38.644804+00:00",
-    "updated_at": "2026-12-10T04:03:49.363540+00:00",
+    "updated_at": "2026-12-11T04:04:08.300314+00:00",
     "cfp_close_date": "2027-01-15",
     "event_start_date": "2027-02-19"
   },
@@ -56661,7 +56661,7 @@
     ],
     "external_id": "developers-events::https-basconf-org::1806710400000",
     "created_at": "2026-11-16T04:03:38.644819+00:00",
-    "updated_at": "2026-12-10T04:03:49.363560+00:00",
+    "updated_at": "2026-12-11T04:04:08.300339+00:00",
     "cfp_close_date": "2027-01-15",
     "event_start_date": "2027-04-03"
   },
@@ -56692,7 +56692,7 @@
     ],
     "external_id": "developers-events::https-swnomsec-org::1807574400000",
     "created_at": "2026-11-16T04:03:38.644826+00:00",
-    "updated_at": "2026-12-10T04:03:49.363575+00:00",
+    "updated_at": "2026-12-11T04:04:08.300359+00:00",
     "cfp_close_date": "2027-01-15",
     "event_start_date": "2027-04-13",
     "event_end_date": "2027-04-14"
@@ -56724,7 +56724,7 @@
     ],
     "external_id": "developers-events::https-www-globalaicastellon-es::1803081600000",
     "created_at": "2026-11-16T04:03:38.644886+00:00",
-    "updated_at": "2026-12-10T04:03:49.363656+00:00",
+    "updated_at": "2026-12-11T04:04:08.300456+00:00",
     "cfp_close_date": "2027-01-18",
     "event_start_date": "2027-02-20"
   },
@@ -56755,7 +56755,7 @@
     ],
     "external_id": "developers-events::https-www-powerplatformcastellon-es::1803081600000",
     "created_at": "2026-11-16T04:03:38.644892+00:00",
-    "updated_at": "2026-12-10T04:03:49.363663+00:00",
+    "updated_at": "2026-12-11T04:04:08.300465+00:00",
     "cfp_close_date": "2027-01-18",
     "event_start_date": "2027-02-20"
   },
@@ -56790,7 +56790,7 @@
     ],
     "external_id": "developers-events::https-events-linuxfoundation-org-agntcon-mcpcon-north-america::1808870400000",
     "created_at": "2026-11-16T04:03:38.644899+00:00",
-    "updated_at": "2026-12-10T04:03:49.363673+00:00",
+    "updated_at": "2026-12-11T04:04:08.300476+00:00",
     "cfp_close_date": "2027-01-18",
     "event_start_date": "2027-04-28",
     "event_end_date": "2027-04-29"
@@ -56822,7 +56822,7 @@
     ],
     "external_id": "developers-events::https-homebrewcon-org::1815696000000",
     "created_at": "2026-11-16T04:03:38.644936+00:00",
-    "updated_at": "2026-12-10T04:03:49.363713+00:00",
+    "updated_at": "2026-12-11T04:04:08.300526+00:00",
     "cfp_close_date": "2027-01-20",
     "event_start_date": "2027-07-16",
     "event_end_date": "2027-07-17"
@@ -56854,7 +56854,7 @@
     ],
     "external_id": "developers-events::https-bsidessgf-com::1806364800000",
     "created_at": "2026-11-16T04:03:38.645006+00:00",
-    "updated_at": "2026-12-10T04:03:49.363916+00:00",
+    "updated_at": "2026-12-11T04:04:08.300760+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-03-30"
   },
@@ -56889,7 +56889,7 @@
     ],
     "external_id": "developers-events::https-kcdtexas-org-2027::1808438400000",
     "created_at": "2026-11-16T04:03:38.645027+00:00",
-    "updated_at": "2026-12-10T04:03:49.363962+00:00",
+    "updated_at": "2026-12-11T04:04:08.300815+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-04-23"
   },
@@ -56924,7 +56924,7 @@
     ],
     "external_id": "developers-events::https-bsidescharm-org::1808438400000",
     "created_at": "2026-11-16T04:03:38.645033+00:00",
-    "updated_at": "2026-12-10T04:03:49.363972+00:00",
+    "updated_at": "2026-12-11T04:04:08.300826+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-04-23",
     "event_end_date": "2027-04-24"
@@ -56956,7 +56956,7 @@
     ],
     "external_id": "developers-events::https-globalpowerplatformbootcamp2027alicante-eventbrite-es::1803081600000",
     "created_at": "2026-11-16T04:03:38.645109+00:00",
-    "updated_at": "2026-12-10T04:03:49.364112+00:00",
+    "updated_at": "2026-12-11T04:04:08.300990+00:00",
     "cfp_close_date": "2027-02-07",
     "event_start_date": "2027-02-20"
   },
@@ -56987,7 +56987,7 @@
     ],
     "external_id": "developers-events::https-foss-north-se-2027-index-html::1808092800000",
     "created_at": "2026-11-16T04:03:38.645143+00:00",
-    "updated_at": "2026-12-10T04:03:49.364170+00:00",
+    "updated_at": "2026-12-11T04:04:08.301087+00:00",
     "cfp_close_date": "2027-02-15",
     "event_start_date": "2027-04-19",
     "event_end_date": "2027-04-20"
@@ -57023,7 +57023,7 @@
     ],
     "external_id": "developers-events::https-pretalx-com-offensivecon27::1810857600000",
     "created_at": "2026-11-16T04:03:38.645202+00:00",
-    "updated_at": "2026-12-10T04:03:49.364322+00:00",
+    "updated_at": "2026-12-11T04:04:08.301302+00:00",
     "cfp_close_date": "2027-03-01",
     "event_start_date": "2027-05-21",
     "event_end_date": "2027-05-22"
@@ -57055,7 +57055,7 @@
     ],
     "external_id": "developers-events::http-perconalive-com::1809993600000",
     "created_at": "2026-11-16T04:03:38.645210+00:00",
-    "updated_at": "2026-12-10T04:03:49.364331+00:00",
+    "updated_at": "2026-12-11T04:04:08.301313+00:00",
     "cfp_close_date": "2027-03-05",
     "event_start_date": "2027-05-11",
     "event_end_date": "2027-05-13"
@@ -57087,7 +57087,7 @@
     ],
     "external_id": "developers-events::https-www-cloudland-org::1811721600000",
     "created_at": "2026-11-16T04:03:38.645219+00:00",
-    "updated_at": "2026-12-10T04:03:49.364341+00:00",
+    "updated_at": "2026-12-11T04:04:08.301324+00:00",
     "cfp_close_date": "2027-03-17",
     "event_start_date": "2027-05-31",
     "event_end_date": "2027-06-02"
@@ -57119,7 +57119,7 @@
     ],
     "external_id": "developers-events::https-bsidescdmx-org::1815696000000",
     "created_at": "2026-11-16T04:03:38.645258+00:00",
-    "updated_at": "2026-12-10T04:03:49.364417+00:00",
+    "updated_at": "2026-12-11T04:04:08.301426+00:00",
     "cfp_close_date": "2027-04-17",
     "event_start_date": "2027-07-16"
   },
@@ -57209,7 +57209,7 @@
     ],
     "external_id": "developers-events::https-london-cityaiconf-org::1808265600000",
     "created_at": "2026-11-18T04:03:39.598940+00:00",
-    "updated_at": "2026-12-10T04:03:49.363197+00:00",
+    "updated_at": "2026-12-11T04:04:08.299878+00:00",
     "cfp_close_date": "2026-12-31",
     "event_start_date": "2027-04-21",
     "event_end_date": "2027-04-23"
@@ -57241,7 +57241,7 @@
     ],
     "external_id": "developers-events::https-london-cityjsconf-org::1808265600000",
     "created_at": "2026-11-18T04:03:39.599279+00:00",
-    "updated_at": "2026-12-10T04:03:49.363584+00:00",
+    "updated_at": "2026-12-11T04:04:08.300370+00:00",
     "cfp_close_date": "2027-01-15",
     "event_start_date": "2027-04-21",
     "event_end_date": "2027-04-23"
@@ -57305,7 +57305,7 @@
     ],
     "external_id": "developers-events::https-dayofdata-org-jax::1810252800000",
     "created_at": "2026-11-18T04:03:39.599762+00:00",
-    "updated_at": "2026-12-10T04:03:49.364394+00:00",
+    "updated_at": "2026-12-11T04:04:08.301394+00:00",
     "cfp_close_date": "2027-03-31",
     "event_start_date": "2027-05-14",
     "event_end_date": "2027-05-15"
@@ -57337,7 +57337,7 @@
     ],
     "external_id": "developers-events::https-www-comsum-co-uk-brum-27::1813795200000",
     "created_at": "2026-11-18T04:03:39.599802+00:00",
-    "updated_at": "2026-12-10T04:03:49.364423+00:00",
+    "updated_at": "2026-12-11T04:04:08.301435+00:00",
     "cfp_close_date": "2027-04-29",
     "event_start_date": "2027-06-24"
   },
@@ -57372,7 +57372,7 @@
     ],
     "external_id": "developers-events::https-us-pycon-org::1810080000000",
     "created_at": "2026-11-22T04:03:38.835638+00:00",
-    "updated_at": "2026-12-10T04:03:49.363026+00:00",
+    "updated_at": "2026-12-11T04:04:08.299621+00:00",
     "cfp_close_date": "2026-12-19",
     "event_start_date": "2027-05-12",
     "event_end_date": "2027-05-18"
@@ -57408,7 +57408,7 @@
     ],
     "external_id": "developers-events::https-bsidesot-uk::1807228800000",
     "created_at": "2026-11-22T04:03:38.835868+00:00",
-    "updated_at": "2026-12-10T04:03:49.363297+00:00",
+    "updated_at": "2026-12-11T04:04:08.300001+00:00",
     "cfp_close_date": "2027-01-03",
     "event_start_date": "2027-04-09"
   },
@@ -57447,7 +57447,7 @@
     ],
     "external_id": "developers-events::https-www-devfest-stockholm-com::1801785600000",
     "created_at": "2026-11-22T04:03:38.835915+00:00",
-    "updated_at": "2026-12-10T04:03:49.363352+00:00",
+    "updated_at": "2026-12-11T04:04:08.300068+00:00",
     "cfp_close_date": "2027-01-08",
     "event_start_date": "2027-02-05"
   },
@@ -57482,7 +57482,7 @@
     ],
     "external_id": "developers-events::https-berlinbuzzwords-de::1812844800000",
     "created_at": "2026-11-22T04:03:38.836386+00:00",
-    "updated_at": "2026-12-10T04:03:49.364218+00:00",
+    "updated_at": "2026-12-11T04:04:08.301166+00:00",
     "cfp_close_date": "2027-02-21",
     "event_start_date": "2027-06-13",
     "event_end_date": "2027-06-15"
@@ -57620,7 +57620,7 @@
     ],
     "external_id": "developers-events::https-2027-geecon-org::1810166400000",
     "created_at": "2026-11-23T04:03:31.015215+00:00",
-    "updated_at": "2026-12-10T04:03:49.363795+00:00",
+    "updated_at": "2026-12-11T04:04:08.300626+00:00",
     "cfp_close_date": "2027-01-29",
     "event_start_date": "2027-05-13",
     "event_end_date": "2027-05-14"
@@ -57656,7 +57656,7 @@
     ],
     "external_id": "developers-events::https-techleadconf-com::1810771200000",
     "created_at": "2026-11-23T04:03:31.015469+00:00",
-    "updated_at": "2026-12-10T04:03:49.364347+00:00",
+    "updated_at": "2026-12-11T04:04:08.301332+00:00",
     "cfp_close_date": "2027-03-20",
     "event_start_date": "2027-05-20"
   },
@@ -57687,7 +57687,7 @@
     ],
     "external_id": "developers-events::https-www-boisecodecamp-com::1809129600000",
     "created_at": "2026-11-23T04:03:31.015485+00:00",
-    "updated_at": "2026-12-10T04:03:49.364386+00:00",
+    "updated_at": "2026-12-11T04:04:08.301383+00:00",
     "cfp_close_date": "2027-03-31",
     "event_start_date": "2027-05-01"
   },
@@ -57722,7 +57722,7 @@
     ],
     "external_id": "developers-events::https-www-comsum-co-uk::1822262400000",
     "created_at": "2026-11-23T04:03:31.015566+00:00",
-    "updated_at": "2026-12-10T04:03:49.364496+00:00",
+    "updated_at": "2026-12-11T04:04:08.301524+00:00",
     "cfp_close_date": "2027-06-30",
     "event_start_date": "2027-09-30"
   },
@@ -57753,7 +57753,7 @@
     ],
     "external_id": "developers-events::https-arcasiles-com::1825027200000",
     "created_at": "2026-11-23T04:03:31.015588+00:00",
-    "updated_at": "2026-12-10T04:03:49.364518+00:00",
+    "updated_at": "2026-12-11T04:04:08.301552+00:00",
     "cfp_close_date": "2027-11-06",
     "event_start_date": "2027-11-01"
   },
@@ -57945,7 +57945,7 @@
     ],
     "external_id": "developers-events::https-www-devoxx-fr::1807056000000",
     "created_at": "2026-11-24T04:03:41.133939+00:00",
-    "updated_at": "2026-12-10T04:03:49.363442+00:00",
+    "updated_at": "2026-12-11T04:04:08.300193+00:00",
     "cfp_close_date": "2027-01-10",
     "event_start_date": "2027-04-07",
     "event_end_date": "2027-04-09"
@@ -57981,7 +57981,7 @@
     ],
     "external_id": "developers-events::https-springio-net::1808870400000",
     "created_at": "2026-11-25T04:03:38.321166+00:00",
-    "updated_at": "2026-12-10T04:03:49.364078+00:00",
+    "updated_at": "2026-12-11T04:04:08.300948+00:00",
     "cfp_close_date": "2027-02-05",
     "event_start_date": "2027-04-28",
     "event_end_date": "2027-04-30"
@@ -58013,7 +58013,7 @@
     ],
     "external_id": "developers-events::https-umedev-org::1805328000000",
     "created_at": "2026-11-25T04:03:38.321236+00:00",
-    "updated_at": "2026-12-10T04:03:49.364209+00:00",
+    "updated_at": "2026-12-11T04:04:08.301135+00:00",
     "cfp_close_date": "2027-02-20",
     "event_start_date": "2027-03-18"
   },
@@ -58056,7 +58056,7 @@
     ],
     "external_id": "developers-events::https-techready-live::1812585600000",
     "created_at": "2026-11-25T04:03:38.321319+00:00",
-    "updated_at": "2026-12-10T04:03:49.364373+00:00",
+    "updated_at": "2026-12-11T04:04:08.301363+00:00",
     "cfp_close_date": "2027-03-28",
     "event_start_date": "2027-06-10"
   },
@@ -58087,7 +58087,7 @@
     ],
     "external_id": "developers-events::https-agileniort-fr::1805932800000",
     "created_at": "2026-11-28T04:03:20.699755+00:00",
-    "updated_at": "2026-12-10T04:03:49.363336+00:00",
+    "updated_at": "2026-12-11T04:04:08.300048+00:00",
     "cfp_close_date": "2027-01-06",
     "event_start_date": "2027-03-25"
   },
@@ -58122,7 +58122,7 @@
     ],
     "external_id": "developers-events::https-gdg-community-dev-events-details-google-gdg-marrakesh-presents-devfest-morocco-26::1797638400000",
     "created_at": "2026-11-30T04:03:31.938215+00:00",
-    "updated_at": "2026-12-10T04:03:49.362807+00:00",
+    "updated_at": "2026-12-11T04:04:08.299357+00:00",
     "cfp_close_date": "2026-12-13",
     "event_start_date": "2026-12-19"
   },
@@ -58153,7 +58153,7 @@
     ],
     "external_id": "developers-events::https-2027-conf-agile-france-org::1805328000000",
     "created_at": "2026-11-30T04:03:31.938655+00:00",
-    "updated_at": "2026-12-10T04:03:49.363420+00:00",
+    "updated_at": "2026-12-11T04:04:08.300165+00:00",
     "cfp_close_date": "2027-01-10",
     "event_start_date": "2027-03-18",
     "event_end_date": "2027-03-19"
@@ -58185,7 +58185,7 @@
     ],
     "external_id": "developers-events::https-pretalx-com-offensivecon27-tokyo::1824595200000",
     "created_at": "2026-11-30T04:03:31.939219+00:00",
-    "updated_at": "2026-12-10T04:03:49.364505+00:00",
+    "updated_at": "2026-12-11T04:04:08.301535+00:00",
     "cfp_close_date": "2027-08-01",
     "event_start_date": "2027-10-27",
     "event_end_date": "2027-10-28"
@@ -58236,7 +58236,7 @@
     ],
     "external_id": "developers-events::https-ngbaguette-angulardevs-fr-en::1811462400000",
     "created_at": "2026-12-01T04:04:59.790084+00:00",
-    "updated_at": "2026-12-10T04:03:49.363817+00:00",
+    "updated_at": "2026-12-11T04:04:08.300653+00:00",
     "cfp_close_date": "2027-01-29",
     "event_start_date": "2027-05-28"
   },
@@ -58438,7 +58438,7 @@
     ],
     "external_id": "developers-events::https-pycon-sk::1804809600000",
     "created_at": "2026-12-03T04:04:17.980846+00:00",
-    "updated_at": "2026-12-10T04:03:49.362888+00:00",
+    "updated_at": "2026-12-11T04:04:08.299449+00:00",
     "cfp_close_date": "2026-12-14",
     "event_start_date": "2027-03-12",
     "event_end_date": "2027-03-13"
@@ -58470,7 +58470,7 @@
     ],
     "external_id": "developers-events::https-europe-sugcon-events::1807747200000",
     "created_at": "2026-12-03T04:04:17.980977+00:00",
-    "updated_at": "2026-12-10T04:03:49.363059+00:00",
+    "updated_at": "2026-12-11T04:04:08.299703+00:00",
     "cfp_close_date": "2026-12-20",
     "event_start_date": "2027-04-15",
     "event_end_date": "2027-04-16"
@@ -58506,7 +58506,7 @@
     ],
     "external_id": "developers-events::https-gdg-community-dev-events-details-google-gdg-rehovot-presents-devfest-2026-physical-ai::1798588800000",
     "created_at": "2026-12-03T04:04:17.981016+00:00",
-    "updated_at": "2026-12-10T04:03:49.363112+00:00",
+    "updated_at": "2026-12-11T04:04:08.299768+00:00",
     "cfp_close_date": "2026-12-30",
     "event_start_date": "2026-12-30"
   },
@@ -58541,7 +58541,7 @@
     ],
     "external_id": "developers-events::https-gdg-community-dev-events-details-google-gdg-riga-presents-devfest-riga-2027::1801872000000",
     "created_at": "2026-12-03T04:04:17.981107+00:00",
-    "updated_at": "2026-12-10T04:03:49.363237+00:00",
+    "updated_at": "2026-12-11T04:04:08.299927+00:00",
     "cfp_close_date": "2027-01-01",
     "event_start_date": "2027-02-06"
   },
@@ -58576,7 +58576,7 @@
     ],
     "external_id": "developers-events::https-posetteconf-com-2027::1806364800000",
     "created_at": "2026-12-03T04:04:17.981143+00:00",
-    "updated_at": "2026-12-10T04:03:49.363290+00:00",
+    "updated_at": "2026-12-11T04:04:08.299992+00:00",
     "cfp_close_date": "2027-01-03",
     "event_start_date": "2027-03-30",
     "event_end_date": "2027-03-31"
@@ -58612,7 +58612,7 @@
     ],
     "external_id": "developers-events::https-2027-nordicpgday-org::1805155200000",
     "created_at": "2026-12-03T04:04:17.981193+00:00",
-    "updated_at": "2026-12-10T04:03:49.363366+00:00",
+    "updated_at": "2026-12-11T04:04:08.300085+00:00",
     "cfp_close_date": "2027-01-08",
     "event_start_date": "2027-03-16"
   },
@@ -58647,7 +58647,7 @@
     ],
     "external_id": "developers-events::https-2027-pgday-paris::1805328000000",
     "created_at": "2026-12-03T04:04:17.981232+00:00",
-    "updated_at": "2026-12-10T04:03:49.363426+00:00",
+    "updated_at": "2026-12-11T04:04:08.300173+00:00",
     "cfp_close_date": "2027-01-10",
     "event_start_date": "2027-03-18"
   },
@@ -58682,7 +58682,7 @@
     ],
     "external_id": "developers-events::https-2027-pgconf-de::1807574400000",
     "created_at": "2026-12-03T04:04:17.981253+00:00",
-    "updated_at": "2026-12-10T04:03:49.363460+00:00",
+    "updated_at": "2026-12-11T04:04:08.300216+00:00",
     "cfp_close_date": "2027-01-11",
     "event_start_date": "2027-04-13",
     "event_end_date": "2027-04-14"
@@ -58714,7 +58714,7 @@
     ],
     "external_id": "developers-events::https-2027-pgconf-dev::1809993600000",
     "created_at": "2026-12-03T04:04:17.981286+00:00",
-    "updated_at": "2026-12-10T04:03:49.363506+00:00",
+    "updated_at": "2026-12-11T04:04:08.300273+00:00",
     "cfp_close_date": "2027-01-12",
     "event_start_date": "2027-05-11",
     "event_end_date": "2027-05-14"
@@ -58750,7 +58750,7 @@
     ],
     "external_id": "developers-events::https-2027-pgdayboston-org::1807315200000",
     "created_at": "2026-12-03T04:04:17.981325+00:00",
-    "updated_at": "2026-12-10T04:03:49.363567+00:00",
+    "updated_at": "2026-12-11T04:04:08.300348+00:00",
     "cfp_close_date": "2027-01-15",
     "event_start_date": "2027-04-10"
   },
@@ -58785,7 +58785,7 @@
     ],
     "external_id": "developers-events::https-cz-pycon-org-2027::1807833600000",
     "created_at": "2026-12-03T04:04:17.981369+00:00",
-    "updated_at": "2026-12-10T04:03:49.363630+00:00",
+    "updated_at": "2026-12-11T04:04:08.300426+00:00",
     "cfp_close_date": "2027-01-17",
     "event_start_date": "2027-04-16",
     "event_end_date": "2027-04-18"
@@ -58821,7 +58821,7 @@
     ],
     "external_id": "developers-events::https-www-powerplatformbootcamp-com-2027-location-detail::1802995200000",
     "created_at": "2026-12-03T04:04:17.981422+00:00",
-    "updated_at": "2026-12-10T04:03:49.363722+00:00",
+    "updated_at": "2026-12-11T04:04:08.300538+00:00",
     "cfp_close_date": "2027-01-21",
     "event_start_date": "2027-02-19",
     "event_end_date": "2027-02-20"
@@ -58853,7 +58853,7 @@
     ],
     "external_id": "developers-events::https-makeit-si::1811116800000",
     "created_at": "2026-12-03T04:04:17.981428+00:00",
-    "updated_at": "2026-12-10T04:03:49.363731+00:00",
+    "updated_at": "2026-12-11T04:04:08.300549+00:00",
     "cfp_close_date": "2027-01-22",
     "event_start_date": "2027-05-24",
     "event_end_date": "2027-05-26"
@@ -58897,7 +58897,7 @@
     ],
     "external_id": "developers-events::https-app-advocu-com-events-6adb23252cc193a61d3372f3::1801267200000",
     "created_at": "2026-12-03T04:04:17.981434+00:00",
-    "updated_at": "2026-12-10T04:03:49.363738+00:00",
+    "updated_at": "2026-12-11T04:04:08.300557+00:00",
     "cfp_close_date": "2027-01-23",
     "event_start_date": "2027-01-30"
   },
@@ -58928,7 +58928,7 @@
     ],
     "external_id": "developers-events::https-nerdearla-com-chile::1807747200000",
     "created_at": "2026-12-03T04:04:17.981443+00:00",
-    "updated_at": "2026-12-10T04:03:49.363763+00:00",
+    "updated_at": "2026-12-11T04:04:08.300587+00:00",
     "cfp_close_date": "2027-01-24",
     "event_start_date": "2027-04-15",
     "event_end_date": "2027-04-17"
@@ -58964,7 +58964,7 @@
     ],
     "external_id": "developers-events::https-globalai-community-e-4gqz0wm2::1804291200000",
     "created_at": "2026-12-03T04:04:17.981490+00:00",
-    "updated_at": "2026-12-10T04:03:49.363894+00:00",
+    "updated_at": "2026-12-11T04:04:08.300733+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-03-06"
   },
@@ -58995,7 +58995,7 @@
     ],
     "external_id": "developers-events::https-postgresconf-org-conferences-2027::1808265600000",
     "created_at": "2026-12-03T04:04:17.981516+00:00",
-    "updated_at": "2026-12-10T04:03:49.363955+00:00",
+    "updated_at": "2026-12-11T04:04:08.300807+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-04-21",
     "event_end_date": "2027-04-23"
@@ -59027,7 +59027,7 @@
     ],
     "external_id": "developers-events::https-data-conference-ch::1810857600000",
     "created_at": "2026-12-03T04:04:17.981559+00:00",
-    "updated_at": "2026-12-10T04:03:49.364015+00:00",
+    "updated_at": "2026-12-11T04:04:08.300879+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-05-21"
   },
@@ -59062,7 +59062,7 @@
     ],
     "external_id": "developers-events::https-devopsdays-org-events-2027-baltimore::1810598400000",
     "created_at": "2026-12-03T04:04:17.981587+00:00",
-    "updated_at": "2026-12-10T04:03:49.364105+00:00",
+    "updated_at": "2026-12-11T04:04:08.300982+00:00",
     "cfp_close_date": "2027-02-05",
     "event_start_date": "2027-05-18",
     "event_end_date": "2027-05-19"
@@ -59094,7 +59094,7 @@
     ],
     "external_id": "developers-events::https-techtacticsineducation-com::1809388800000",
     "created_at": "2026-12-03T04:04:17.981637+00:00",
-    "updated_at": "2026-12-10T04:03:49.364202+00:00",
+    "updated_at": "2026-12-11T04:04:08.301126+00:00",
     "cfp_close_date": "2027-02-19",
     "event_start_date": "2027-05-04"
   },
@@ -59129,7 +59129,7 @@
     ],
     "external_id": "developers-events::https-orlandocodecamp-com::1807920000000",
     "created_at": "2026-12-03T04:04:17.981659+00:00",
-    "updated_at": "2026-12-10T04:03:49.364242+00:00",
+    "updated_at": "2026-12-11T04:04:08.301203+00:00",
     "cfp_close_date": "2027-02-28",
     "event_start_date": "2027-04-17"
   },
@@ -59164,7 +59164,7 @@
     ],
     "external_id": "developers-events::https-wintertech-it::1801958400000",
     "created_at": "2026-12-04T04:03:13.228015+00:00",
-    "updated_at": "2026-12-10T04:03:49.363404+00:00",
+    "updated_at": "2026-12-11T04:04:08.300133+00:00",
     "cfp_close_date": "2027-01-10",
     "event_start_date": "2027-02-07"
   },
@@ -59199,7 +59199,7 @@
     ],
     "external_id": "developers-events::https-awsbayarea-com-community-day-2027-womens-summit::1804464000000",
     "created_at": "2026-12-04T04:03:13.228114+00:00",
-    "updated_at": "2026-12-10T04:03:49.363547+00:00",
+    "updated_at": "2026-12-11T04:04:08.300323+00:00",
     "cfp_close_date": "2027-01-15",
     "event_start_date": "2027-03-08"
   },
@@ -59234,7 +59234,7 @@
     ],
     "external_id": "developers-events::https-ispe-org-conferences-ispe-nordic-affiliate-quality-summit-and-workshop-2027::1806969600000",
     "created_at": "2026-12-04T04:03:13.228306+00:00",
-    "updated_at": "2026-12-10T04:03:49.363933+00:00",
+    "updated_at": "2026-12-11T04:04:08.300780+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-04-06",
     "event_end_date": "2027-04-07"
@@ -59270,7 +59270,7 @@
     ],
     "external_id": "developers-events::https-pivotcon-org::1809475200000",
     "created_at": "2026-12-04T04:03:13.228382+00:00",
-    "updated_at": "2026-12-10T04:03:49.364088+00:00",
+    "updated_at": "2026-12-11T04:04:08.300960+00:00",
     "cfp_close_date": "2027-02-05",
     "event_start_date": "2027-05-05",
     "event_end_date": "2027-05-07"
@@ -59306,7 +59306,7 @@
     ],
     "external_id": "developers-events::https-sunny-tech-io::1814400000000",
     "created_at": "2026-12-04T04:03:13.228469+00:00",
-    "updated_at": "2026-12-10T04:03:49.364293+00:00",
+    "updated_at": "2026-12-11T04:04:08.301268+00:00",
     "cfp_close_date": "2027-02-28",
     "event_start_date": "2027-07-01",
     "event_end_date": "2027-07-02"
@@ -59338,7 +59338,7 @@
     ],
     "external_id": "developers-events::https-lesrencontresdupmi-com::1810512000000",
     "created_at": "2026-12-06T04:03:15.615849+00:00",
-    "updated_at": "2026-12-10T04:03:49.363786+00:00",
+    "updated_at": "2026-12-11T04:04:08.300615+00:00",
     "cfp_close_date": "2027-01-25",
     "event_start_date": "2027-05-17",
     "event_end_date": "2027-05-18"
@@ -59370,7 +59370,7 @@
     ],
     "external_id": "developers-events::https-www-aashe-org-canada-forum::1810771200000",
     "created_at": "2026-12-06T04:03:15.615870+00:00",
-    "updated_at": "2026-12-10T04:03:49.363805+00:00",
+    "updated_at": "2026-12-11T04:04:08.300637+00:00",
     "cfp_close_date": "2027-01-29",
     "event_start_date": "2027-05-20",
     "event_end_date": "2027-05-21"
@@ -59402,7 +59402,7 @@
     ],
     "external_id": "developers-events::https-www-owasp-org::1813795200000",
     "created_at": "2026-12-06T04:03:15.615889+00:00",
-    "updated_at": "2026-12-10T04:03:49.363836+00:00",
+    "updated_at": "2026-12-11T04:04:08.300676+00:00",
     "cfp_close_date": "2027-01-29",
     "event_start_date": "2027-06-24",
     "event_end_date": "2027-06-25"
@@ -59438,7 +59438,7 @@
     ],
     "external_id": "developers-events::https-www-ai-athens-gr::1803945600000",
     "created_at": "2026-12-06T04:03:15.615896+00:00",
-    "updated_at": "2026-12-10T04:03:49.363845+00:00",
+    "updated_at": "2026-12-11T04:04:08.300687+00:00",
     "cfp_close_date": "2027-01-30",
     "event_start_date": "2027-03-02",
     "event_end_date": "2027-03-05"
@@ -59474,7 +59474,7 @@
     ],
     "external_id": "developers-events::https-www-powerplatformbootcamp-com-2027-location-detail::1803081600000",
     "created_at": "2026-12-06T04:03:15.615908+00:00",
-    "updated_at": "2026-12-10T04:03:49.363859+00:00",
+    "updated_at": "2026-12-11T04:04:08.300704+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-02-20"
   },
@@ -59509,7 +59509,7 @@
     ],
     "external_id": "developers-events::https-bizappslatamsummit-com::1803945600000",
     "created_at": "2026-12-06T04:03:15.615919+00:00",
-    "updated_at": "2026-12-10T04:03:49.363886+00:00",
+    "updated_at": "2026-12-11T04:04:08.300724+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-03-02",
     "event_end_date": "2027-03-03"
@@ -59545,7 +59545,7 @@
     ],
     "external_id": "developers-events::https-sessionize-com-west-michigan-m365-community-day-2026-c::1805932800000",
     "created_at": "2026-12-06T04:03:15.615932+00:00",
-    "updated_at": "2026-12-10T04:03:49.363900+00:00",
+    "updated_at": "2026-12-11T04:04:08.300741+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-03-25"
   },
@@ -59576,7 +59576,7 @@
     ],
     "external_id": "developers-events::https-globalazure-pt::1807315200000",
     "created_at": "2026-12-06T04:03:15.615968+00:00",
-    "updated_at": "2026-12-10T04:03:49.363946+00:00",
+    "updated_at": "2026-12-11T04:04:08.300796+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-04-10"
   },
@@ -59607,7 +59607,7 @@
     ],
     "external_id": "developers-events::https-www-aiconf-it::1813795200000",
     "created_at": "2026-12-06T04:03:15.616034+00:00",
-    "updated_at": "2026-12-10T04:03:49.364031+00:00",
+    "updated_at": "2026-12-11T04:04:08.300898+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-06-24"
   },
@@ -59638,7 +59638,7 @@
     ],
     "external_id": "developers-events::https-starwestconf-com::1821312000000",
     "created_at": "2026-12-06T04:03:15.616039+00:00",
-    "updated_at": "2026-12-10T04:03:49.364042+00:00",
+    "updated_at": "2026-12-11T04:04:08.300909+00:00",
     "cfp_close_date": "2027-01-31",
     "event_start_date": "2027-09-19",
     "event_end_date": "2027-09-24"
@@ -59678,7 +59678,7 @@
     ],
     "external_id": "developers-events::https-www-poweraisummit-com::1802995200000",
     "created_at": "2026-12-06T04:03:15.616058+00:00",
-    "updated_at": "2026-12-10T04:03:49.364069+00:00",
+    "updated_at": "2026-12-11T04:04:08.300937+00:00",
     "cfp_close_date": "2027-02-05",
     "event_start_date": "2027-02-19"
   },
@@ -59713,7 +59713,7 @@
     ],
     "external_id": "developers-events::https-www-bsidesslc-org::1809561600000",
     "created_at": "2026-12-06T04:03:15.616092+00:00",
-    "updated_at": "2026-12-10T04:03:49.364097+00:00",
+    "updated_at": "2026-12-11T04:04:08.300971+00:00",
     "cfp_close_date": "2027-02-05",
     "event_start_date": "2027-05-06",
     "event_end_date": "2027-05-07"
@@ -59749,7 +59749,7 @@
     ],
     "external_id": "developers-events::https-usergroups-databricks-com-skane-databricks-user-group::1803513600000",
     "created_at": "2026-12-06T04:03:15.616113+00:00",
-    "updated_at": "2026-12-10T04:03:49.364119+00:00",
+    "updated_at": "2026-12-11T04:04:08.300998+00:00",
     "cfp_close_date": "2027-02-07",
     "event_start_date": "2027-02-25"
   },
@@ -59784,7 +59784,7 @@
     ],
     "external_id": "developers-events::https-awscommunitydayaus-com::1805500800000",
     "created_at": "2026-12-06T04:03:15.616118+00:00",
-    "updated_at": "2026-12-10T04:03:49.364126+00:00",
+    "updated_at": "2026-12-11T04:04:08.301006+00:00",
     "cfp_close_date": "2027-02-07",
     "event_start_date": "2027-03-20"
   },
@@ -59815,7 +59815,7 @@
     ],
     "external_id": "developers-events::https-codegarden-umbraco-com::1812326400000",
     "created_at": "2026-12-06T04:03:15.616137+00:00",
-    "updated_at": "2026-12-10T04:03:49.364151+00:00",
+    "updated_at": "2026-12-11T04:04:08.301055+00:00",
     "cfp_close_date": "2027-02-08",
     "event_start_date": "2027-06-07",
     "event_end_date": "2027-06-11"
@@ -59851,7 +59851,7 @@
     ],
     "external_id": "developers-events::https-groupement-numerique-fr-road-to-geneva::1812585600000",
     "created_at": "2026-12-06T04:03:15.616168+00:00",
-    "updated_at": "2026-12-10T04:03:49.364186+00:00",
+    "updated_at": "2026-12-11T04:04:08.301106+00:00",
     "cfp_close_date": "2027-02-15",
     "event_start_date": "2027-06-10"
   },
@@ -59882,7 +59882,7 @@
     ],
     "external_id": "developers-events::https-www-cyb3r-days-com::1820275200000",
     "created_at": "2026-12-06T04:03:15.616200+00:00",
-    "updated_at": "2026-12-10T04:03:49.364227+00:00",
+    "updated_at": "2026-12-11T04:04:08.301183+00:00",
     "cfp_close_date": "2027-02-27",
     "event_start_date": "2027-09-07",
     "event_end_date": "2027-09-08"
@@ -59918,7 +59918,7 @@
     ],
     "external_id": "developers-events::https-bsidesporto-org::1809561600000",
     "created_at": "2026-12-06T04:03:15.616227+00:00",
-    "updated_at": "2026-12-10T04:03:49.364260+00:00",
+    "updated_at": "2026-12-11T04:04:08.301226+00:00",
     "cfp_close_date": "2027-02-28",
     "event_start_date": "2027-05-06",
     "event_end_date": "2027-05-07"
@@ -59950,7 +59950,7 @@
     ],
     "external_id": "developers-events::https-azurebootcamp-ch::1812585600000",
     "created_at": "2026-12-06T04:03:15.616233+00:00",
-    "updated_at": "2026-12-10T04:03:49.364266+00:00",
+    "updated_at": "2026-12-11T04:04:08.301235+00:00",
     "cfp_close_date": "2027-02-28",
     "event_start_date": "2027-06-10"
   },
@@ -59981,7 +59981,7 @@
     ],
     "external_id": "developers-events::https-www-renderatl-com::1818547200000",
     "created_at": "2026-12-06T04:03:15.616252+00:00",
-    "updated_at": "2026-12-10T04:03:49.364302+00:00",
+    "updated_at": "2026-12-11T04:04:08.301279+00:00",
     "cfp_close_date": "2027-02-28",
     "event_start_date": "2027-08-18",
     "event_end_date": "2027-08-19"
@@ -60013,7 +60013,7 @@
     ],
     "external_id": "developers-events::https-aicodingsummit-com-amsterdam::1810771200000",
     "created_at": "2026-12-06T04:03:15.616259+00:00",
-    "updated_at": "2026-12-10T04:03:49.364312+00:00",
+    "updated_at": "2026-12-11T04:04:08.301290+00:00",
     "cfp_close_date": "2027-03-01",
     "event_start_date": "2027-05-20",
     "event_end_date": "2027-05-24"
@@ -60049,7 +60049,7 @@
     ],
     "external_id": "developers-events::https-sessionize-com-agl-all-member-meeting-japan-2027::1809993600000",
     "created_at": "2026-12-06T04:03:15.616292+00:00",
-    "updated_at": "2026-12-10T04:03:49.364356+00:00",
+    "updated_at": "2026-12-11T04:04:08.301343+00:00",
     "cfp_close_date": "2027-03-21",
     "event_start_date": "2027-05-11",
     "event_end_date": "2027-05-12"
@@ -60085,7 +60085,7 @@
     ],
     "external_id": "developers-events::https-luma-com-uuand2iz::1808265600000",
     "created_at": "2026-12-06T04:03:15.616312+00:00",
-    "updated_at": "2026-12-10T04:03:49.364379+00:00",
+    "updated_at": "2026-12-11T04:04:08.301372+00:00",
     "cfp_close_date": "2027-03-31",
     "event_start_date": "2027-04-21"
   },
@@ -60116,7 +60116,7 @@
     ],
     "external_id": "developers-events::https-cmsconf-com::1821657600000",
     "created_at": "2026-12-06T04:03:15.616355+00:00",
-    "updated_at": "2026-12-10T04:03:49.364432+00:00",
+    "updated_at": "2026-12-11T04:04:08.301446+00:00",
     "cfp_close_date": "2027-04-29",
     "event_start_date": "2027-09-23",
     "event_end_date": "2027-09-25"
@@ -60148,7 +60148,7 @@
     ],
     "external_id": "developers-events::https-shift-infobip-com::1820707200000",
     "created_at": "2026-12-06T04:03:15.616389+00:00",
-    "updated_at": "2026-12-10T04:03:49.364482+00:00",
+    "updated_at": "2026-12-11T04:04:08.301506+00:00",
     "cfp_close_date": "2027-06-25",
     "event_start_date": "2027-09-12",
     "event_end_date": "2027-09-14"
@@ -60180,7 +60180,7 @@
     ],
     "external_id": "developers-events::https-mixitconf-org::1808352000000",
     "created_at": "2026-12-09T04:03:55.000430+00:00",
-    "updated_at": "2026-12-10T04:03:49.363754+00:00",
+    "updated_at": "2026-12-11T04:04:08.300576+00:00",
     "cfp_close_date": "2027-01-23",
     "event_start_date": "2027-04-22",
     "event_end_date": "2027-04-23"
@@ -60199,7 +60199,7 @@
     "source_tags": [],
     "external_id": "developers-events::https-gdg-community-dev-events-details-google-gdg-cloud-egypt-presents-devfest-luxor-cloud-tech-amp-ai-powered-by-gdg-cloud-egypt::1797206400000",
     "created_at": "2026-12-10T04:03:49.362789+00:00",
-    "updated_at": "2026-12-10T04:03:49.362789+00:00",
+    "updated_at": "2026-12-11T04:04:08.299346+00:00",
     "cfp_close_date": "2026-12-13",
     "event_start_date": "2026-12-14"
   },
@@ -60230,7 +60230,7 @@
     ],
     "external_id": "developers-events::https-2027-pycon-de::1808179200000",
     "created_at": "2026-12-10T04:03:49.363061+00:00",
-    "updated_at": "2026-12-10T04:03:49.363061+00:00",
+    "updated_at": "2026-12-11T04:04:08.299715+00:00",
     "cfp_close_date": "2026-12-20",
     "event_start_date": "2027-04-20",
     "event_end_date": "2027-04-22"
@@ -60249,7 +60249,7 @@
     "source_tags": [],
     "external_id": "developers-events::https-bsidesmty-com::1803686400000",
     "created_at": "2026-12-10T04:03:49.363354+00:00",
-    "updated_at": "2026-12-10T04:03:49.363354+00:00",
+    "updated_at": "2026-12-11T04:04:08.300076+00:00",
     "cfp_close_date": "2027-01-08",
     "event_start_date": "2027-02-27"
   },
@@ -60280,7 +60280,7 @@
     ],
     "external_id": "developers-events::https-juliacon-org-2027::1817769600000",
     "created_at": "2026-12-10T04:03:49.363605+00:00",
-    "updated_at": "2026-12-10T04:03:49.363605+00:00",
+    "updated_at": "2026-12-11T04:04:08.300403+00:00",
     "cfp_close_date": "2027-01-15",
     "event_start_date": "2027-08-09",
     "event_end_date": "2027-08-14"
@@ -60312,7 +60312,7 @@
     ],
     "external_id": "developers-events::https-www-writethedocs-org-conf-portland-2027::1809216000000",
     "created_at": "2026-12-10T04:03:49.363682+00:00",
-    "updated_at": "2026-12-10T04:03:49.363682+00:00",
+    "updated_at": "2026-12-11T04:04:08.300496+00:00",
     "cfp_close_date": "2027-01-18",
     "event_start_date": "2027-05-02",
     "event_end_date": "2027-05-04"
@@ -60331,7 +60331,7 @@
     "source_tags": [],
     "external_id": "developers-events::https-widspugetsound-org::1809475200000",
     "created_at": "2026-12-10T04:03:49.363690+00:00",
-    "updated_at": "2026-12-10T04:03:49.363690+00:00",
+    "updated_at": "2026-12-11T04:04:08.300504+00:00",
     "cfp_close_date": "2027-01-18",
     "event_start_date": "2027-05-05"
   },
@@ -60349,7 +60349,7 @@
     "source_tags": [],
     "external_id": "developers-events::https-www-dotsoftwarefactory-com::1811289600000",
     "created_at": "2026-12-10T04:03:49.363806+00:00",
-    "updated_at": "2026-12-10T04:03:49.363806+00:00",
+    "updated_at": "2026-12-11T04:04:08.300645+00:00",
     "cfp_close_date": "2027-01-29",
     "event_start_date": "2027-05-26"
   },
@@ -60367,7 +60367,7 @@
     "source_tags": [],
     "external_id": "developers-events::https-devoxx-pl::1813104000000",
     "created_at": "2026-12-10T04:03:49.364276+00:00",
-    "updated_at": "2026-12-10T04:03:49.364276+00:00",
+    "updated_at": "2026-12-11T04:04:08.301257+00:00",
     "cfp_close_date": "2027-02-28",
     "event_start_date": "2027-06-16",
     "event_end_date": "2027-06-18"
